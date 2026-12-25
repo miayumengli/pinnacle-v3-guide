@@ -18,7 +18,7 @@ Unofficial study guide to the 2026-27 RECF Achieve game, Pinnacle, based on Game
 - Q&A answers come from a copy saved on 2026-11-09.
 - These pages were made with AI help. Do not copy them into an engineering notebook.
 
-Not affiliated with or endorsed by the REC Foundation or VEX Robotics.
+Not affiliated with or endorsed by the REC Foundation or VEX Robotics. Pictures marked RECF belong to the REC Foundation and load from its website.
 
 ## Preview
 

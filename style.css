@@ -88,6 +88,7 @@ button:hover{background:var(--ink);color:#fff}
 .pick-card .go a+a{background:var(--band);border-color:var(--band);color:var(--on)}
 .pick-card .go a:hover{text-decoration:underline}
 .zoom{display:block;text-decoration:none}
+.rmap{width:100%;max-width:620px;height:auto}
 /* ---- phones: wide tables become stacked cards, so nothing needs a sideways swipe ---- */
 @media screen and (max-width:600px){
 header,main,footer{padding-left:16px;padding-right:16px}

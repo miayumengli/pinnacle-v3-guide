@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo programming: plans | Pinnacle v3.0 guide</title>
+<meta name="description" content="Solo programming in RECF Achieve Pinnacle: a suggested plan, alternative plans, a match checklist and practice tests.">
+<link rel="stylesheet" href="style.css">
+<style>
+main a{color:var(--ink)}
+.wide{grid-column:1/-1;margin:0;min-width:0}
+.entry{min-width:640px}.entry input{min-width:62px}.entry select{min-width:104px}
+.calc input[aria-invalid=true]{border:3px solid #000}
+.tests td.n{white-space:normal;min-width:120px}
+@media(max-width:700px){.steps td:nth-child(2){min-width:210px}.steps th.n{white-space:normal}.rules td{min-width:120px}.options td:first-child{min-width:120px}}
+figure img{width:100%;max-width:640px}
+.option{border-top:2px solid var(--ink);margin-top:32px;scroll-margin-top:56px}
+.full th.n,.paces th.n{white-space:normal}
+</style>
+</head>
+<body>
+<div class="site"><div><a href="index.html">Home</a><a href="alliance.html">Alliance</a><a href="solo-driving.html">Solo driving</a><a href="solo-programming.html" aria-current="true">Solo programming</a></div></div>
+
+<header>
+  <h1>Solo programming: plans</h1>
+  <p class="sub">RECF Achieve: Pinnacle, manual v3.0 (2026-11-10). Written 2026-12-24.</p>
+  <p>We suggest coding a short loop between the loader and the near red goal first, then moving up to the center goal. Students decide what their code does (2.3.1), so treat these plans as ideas and questions, not instructions.</p>
+  <div class="tabs"><a href="solo-programming.html">Rules and scoring</a><a href="solo-programming-plans.html" aria-current="page">Plans</a></div>
+</header>
+<nav aria-label="Sections"><div>
+  <a href="#plan">Suggested plan</a><a href="#options">Alternative plans</a><a href="#robot">Robot needs</a><a href="#checklist">Match checklist</a><a href="#practice">Practice tests</a><a href="#open">Not settled</a>
+</div></nav>
+<main>
+<section id="plan">
+<h2>Suggested plan</h2>
+<p><strong>Code Option 1, the home goal, first.</strong> It is one short lane that repeats, so there is only one path to tune. Each layer is on the goal before the robot goes back for the next one, and the first layers need little lift. At the careful pace the estimate is <strong>33 points</strong>.</p>
+<p>That would already be a strong run. At one December 2026 qualifier we looked at, the best coding score was 39. Of 24 teams, 9 had no coding score, and the middle score among the other 15 was 15.</p>
+<figure><img alt="Field map. The robot starts at S beside the upper red loader, drives a short way to stop 1 next to red goal R1, and goes back and forth between the two." src="img/solo-programming-129d84e3.png">
+<figcaption>Option 1. S is the robot center at the start, with its front on red loader LA. The dashed box is an 18 in robot. Stops in inches: S = (13, 134); 1 = (24, 110). The first number is the distance from the red wall. The second is the distance from the audience wall. Pin labels name the two ends: R/Y is red/yellow, B/Y is blue/yellow, Y/Y is yellow/yellow. W1 to W4 are the sets that start at the walls.</figcaption></figure>
+<div class="scroll"><table class="steps"><thead><tr><th class="n">Step</th><th>Do this</th><th class="n">Clock (s), careful</th><th class="n">Clock (s), middle</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Drive to 1 (24, 110). Place the preload pin on R1, red half up.</td><td class="n">7</td><td class="n">5</td><td class="n">15</td></tr>
+<tr><td class="n">2</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n">12</td><td class="n">9</td><td class="n">15</td></tr>
+<tr><td class="n">3</td><td>Drive to 1 (24, 110). Add it to R1 as layer 1, red half up.</td><td class="n">19</td><td class="n">13</td><td class="n">21</td></tr>
+<tr><td class="n">4</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n">25</td><td class="n">17</td><td class="n">21</td></tr>
+<tr><td class="n">5</td><td>Drive to 1 (24, 110). Add it to R1 as layer 2, red half up.</td><td class="n">32</td><td class="n">22</td><td class="n">27</td></tr>
+<tr><td class="n">6</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n">37</td><td class="n">26</td><td class="n">27</td></tr>
+<tr><td class="n">7</td><td>Drive to 1 (24, 110). Add it to R1 as layer 3, red half up.</td><td class="n">45</td><td class="n">31</td><td class="n">33</td></tr>
+<tr><td class="n">8</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n">skip</td><td class="n">35</td><td class="n">33</td></tr>
+<tr><td class="n">9</td><td>Drive to 1 (24, 110). Add it to R1 as layer 4, red half up.</td><td class="n">skip</td><td class="n">41</td><td class="n">39</td></tr>
+<tr><td class="n">10</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n">skip</td><td class="n">45</td><td class="n">39</td></tr>
+<tr><td class="n">11</td><td>Drive to 1 (24, 110). Add it to R1 as layer 5, red half up.</td><td class="n">skip</td><td class="n">50</td><td class="n">45</td></tr>
+</tbody></table></div>
+<p class="note">Clock times are when each step ends. "Points so far" includes 10 for the center pin once the robot has left the loader. "Skip" means there is no time for that layer before our 57 s cut-off.</p>
+<h3>What these numbers assume</h3>
+<ul>
+<li><strong>All times are estimates.</strong> Nothing has been run on a robot. The practice tests below show what to measure.</li>
+<li><strong>Loose pins are not in the times.</strong> Two pins lie at about (24, 120), right in this lane. The first trip has to push them aside or pick them up.</li>
+<li><strong>Turning room is not in the times.</strong> The corners of an 18 in square robot reach 12.7 in from its center. At S the center is only 10 in from the wall, so the robot cannot spin there. It has to back away from the loader before it turns, and line up again on the way in.</li>
+<li><strong>The robot is 18 in long and wide.</strong> The alliance plan uses 16 in. Use your own robot's size.</li>
+<li><strong>Each layer adds 6.5 in.</strong> It fits the manual's pin length, about 6.5 in (1.5.2). Another guess is 4 in. We have not measured it.</li>
+<li><strong>A student has the next set in the loader</strong> each time the robot comes back. The set is ready: clear half of the cup down, red half of the pin up.</li>
+</ul>
+<h3>If it goes wrong</h3>
+<ul>
+<li><strong>Running late:</strong> a trip for layer 3 takes about 13 s at the careful pace. If the robot finishes at R1 after about 44 s, skip the next trip. At the middle pace a late trip takes about 10 s, so the cut-off is about 47 s.</li>
+<li><strong>Missed pickup:</strong> skip that layer instead of waiting at the loader.</li>
+<li><strong>The stack leans or falls:</strong> press stop. What is still nested on a goal counts.</li>
+<li><strong>Only the preload works:</strong> leaving the loader and placing the preload is worth 15. Leaving the loader alone is worth 10.</li>
+</ul>
+<h3>Questions to answer in your code</h3>
+<ul>
+<li>With no field control, which of your functions runs when the program starts? How did you check?</li>
+<li>What ends the run before 60 s if a move gets stuck?</li>
+<li>How does the robot know a set is in the loader: a fixed wait, or a sensor?</li>
+<li>How does the lift know how high to go for each layer?</li>
+<li>After the last layer, what makes sure the robot does nothing else?</li>
+</ul>
+<h3>What to build next: Option 2, the center shuttle</h3>
+<p>Keep the first step. Then take each set to the center goal, where a layer is worth 11 instead of 6. The estimate is <strong>48 points</strong> at the careful pace and <strong>59 points</strong> at the middle pace. The drive is longer, so heading errors matter more. Move to this when Option 1 works almost every time.</p>
+<p>A late trip takes about 16 s at the careful pace and 11 s at the middle pace. If less time than that is left before 57 s, stop. If the center stack looks shaky in practice, plan to finish on R1 instead (Option 4). <a href="#option-2">See the Option 2 map and steps</a>, or <a href="#options">compare all six plans</a>.</p>
+</section>
+<section id="options">
+<h2>Alternative plans</h2>
+<p>All six use the same start and the same assumed times. Compare them with each other, but do not treat the scores as promises. Pick a name in the table to jump to its map and steps.</p>
+<div class="scroll"><table class="options"><thead><tr><th>Option</th><th class="n">Careful</th><th class="n">Middle</th><th class="n">Fast</th><th class="n">Distance</th><th class="n">Driving speed</th><th class="n">Highest place</th><th class="n">Clean run</th></tr></thead><tbody>
+<tr class=pick><td><a href="#option-1">1. Home goal</a> (code first)</td><td class="n">33</td><td class="n">45</td><td class="n">57</td><td class="n">24 ft</td><td class="n">20 in/s</td><td class="n">32.5 in</td><td class="n">57%</td></tr>
+<tr><td><a href="#option-2">2. Center shuttle</a> (next)</td><td class="n">48</td><td class="n">59</td><td class="n">81</td><td class="n">46 ft</td><td class="n">30 in/s</td><td class="n">31.5 in</td><td class="n">63%</td></tr>
+<tr><td><a href="#option-3">3. Big stack to center</a></td><td class="n">76</td><td class="n">93</td><td class="n">93</td><td class="n">26 ft</td><td class="n">30 in/s</td><td class="n">31.5 in</td><td class="n">38%</td></tr>
+<tr><td><a href="#option-4">4. Split goals</a></td><td class="n">48</td><td class="n">60</td><td class="n">66</td><td class="n">47 ft</td><td class="n">28 in/s</td><td class="n">25.0 in</td><td class="n">57%</td></tr>
+<tr><td><a href="#option-5">5. Field lap, no loader</a></td><td class="n">37</td><td class="n">59</td><td class="n">59</td><td class="n">43 ft</td><td class="n">23 in/s</td><td class="n">31.5 in</td><td class="n">63%</td></tr>
+<tr><td><a href="#option-6">6. Neutral goal + roller</a></td><td class="n">33</td><td class="n">39</td><td class="n">51</td><td class="n">38 ft</td><td class="n">24 in/s</td><td class="n">28.5 in</td><td class="n">60%</td></tr>
+</tbody></table></div>
+<p class="note">Careful, Middle and Fast are estimated scores. Everything to the right of them is for the middle pace. Driving speed is the average while the robot is driving. Clean run is the chance that nothing fails if each pickup, placement and roller turn works 95% of the time.</p>
+<div class="scroll"><table><thead><tr><th>Pace</th><th class="n">Top speed</th><th class="n">Acceleration</th><th class="n">Turn and mechanism times</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">40 in/s</td><td class="n">40 in/s&sup2;</td><td class="n">x 1.5</td></tr><tr><td>Middle (called Plan in the PDF)</td><td class="n">50 in/s</td><td class="n">60 in/s&sup2;</td><td class="n">x 1.0</td></tr><tr><td>Fast</td><td class="n">61 in/s</td><td class="n">80 in/s&sup2;</td><td class="n">x 0.75</td></tr></tbody></table></div>
+<h3>How to read the plans</h3>
+<ul>
+<li><strong>Maps:</strong> S is the start, with the robot's front on red loader LA. Numbers are stops, measured at the robot's center. The first number of each pair is inches from the red wall, and the second is inches from the audience wall. Maps show the middle pace.</li>
+<li><strong>Clock columns:</strong> the time when each step ends. "Skip" means there is no time for it before our 57 s cut-off.</li>
+<li><strong>Set-down height:</strong> how high the bottom of the new piece must be, with 6.5 in layers.</li>
+<li><strong>Points so far:</strong> includes 10 for the center pin, counted from the first placement.</li>
+<li><strong>Speed over run:</strong> distance divided by all the time up to the last placement, including loading and placing.</li>
+</ul>
+<article class="option" id="option-1">
+<h3>Option 1. Home goal (code first)</h3>
+<p>Place the preload on the near red goal. Then make short hops between loader LA and that goal, adding one pin-and-cup set each time.</p>
+<figure><img alt="Field map. The robot goes back and forth between S, beside the upper red loader, and stop 1 next to red goal R1." src="img/solo-programming-129d84e3.png"><figcaption>Option 1. Stops in inches: S = (13, 134); 1 = (24, 110).</figcaption></figure>
+<div class="scroll"><table class="paces"><thead><tr><th>Pace</th><th class="n">Score</th><th class="n">Last placement</th><th class="n">Placements</th><th class="n">Distance</th><th class="n">Speed while driving</th><th class="n">Speed over run</th><th class="n">Highest place</th><th class="n">Clean run</th></tr></thead><tbody><tr><td>Careful</td><td class="n">33</td><td class="n">45 s</td><td class="n">4</td><td class="n">15 ft</td><td class="n">16 in/s</td><td class="n">4 in/s</td><td class="n">19.5 in</td><td class="n">70%</td></tr><tr><td>Middle</td><td class="n">45</td><td class="n">50 s</td><td class="n">6</td><td class="n">24 ft</td><td class="n">20 in/s</td><td class="n">6 in/s</td><td class="n">32.5 in</td><td class="n">57%</td></tr><tr><td>Fast</td><td class="n">57</td><td class="n">55 s</td><td class="n">8</td><td class="n">33 ft</td><td class="n">23 in/s</td><td class="n">7 in/s</td><td class="n">45.5 in</td><td class="n">46%</td></tr></tbody></table></div>
+<div class="scroll"><table class="steps full"><thead><tr><th class="n">Step</th><th>Do this</th><th class="n">Set-down height (in)</th><th class="n">Careful (s)</th><th class="n">Middle (s)</th><th class="n">Fast (s)</th><th class="n">Points</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Drive to 1 (24, 110). Place the preload pin on red goal R1, red half up.</td><td class="n">3.3</td><td class="n">7</td><td class="n">5</td><td class="n">4</td><td class="n">+5</td><td class="n">15</td></tr>
+<tr><td class="n">2</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">12</td><td class="n">9</td><td class="n">7</td><td class="n"></td><td class="n">15</td></tr>
+<tr><td class="n">3</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 1, red half up.</td><td class="n">6.5</td><td class="n">19</td><td class="n">13</td><td class="n">10</td><td class="n">+6</td><td class="n">21</td></tr>
+<tr><td class="n">4</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">25</td><td class="n">17</td><td class="n">14</td><td class="n"></td><td class="n">21</td></tr>
+<tr><td class="n">5</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 2, red half up.</td><td class="n">13.0</td><td class="n">32</td><td class="n">22</td><td class="n">18</td><td class="n">+6</td><td class="n">27</td></tr>
+<tr><td class="n">6</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">37</td><td class="n">26</td><td class="n">21</td><td class="n"></td><td class="n">27</td></tr>
+<tr><td class="n">7</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 3, red half up.</td><td class="n">19.5</td><td class="n">45</td><td class="n">31</td><td class="n">25</td><td class="n">+6</td><td class="n">33</td></tr>
+<tr><td class="n">8</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">35</td><td class="n">28</td><td class="n"></td><td class="n">33</td></tr>
+<tr><td class="n">9</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 4, red half up.</td><td class="n">26.0</td><td class="n">skip</td><td class="n">41</td><td class="n">32</td><td class="n">+6</td><td class="n">39</td></tr>
+<tr><td class="n">10</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">45</td><td class="n">35</td><td class="n"></td><td class="n">39</td></tr>
+<tr><td class="n">11</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 5, red half up.</td><td class="n">32.5</td><td class="n">skip</td><td class="n">50</td><td class="n">39</td><td class="n">+6</td><td class="n">45</td></tr>
+<tr><td class="n">12</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">skip</td><td class="n">43</td><td class="n"></td><td class="n">45</td></tr>
+<tr><td class="n">13</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 6, red half up.</td><td class="n">39.0</td><td class="n">skip</td><td class="n">skip</td><td class="n">47</td><td class="n">+6</td><td class="n">51</td></tr>
+<tr><td class="n">14</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">skip</td><td class="n">50</td><td class="n"></td><td class="n">51</td></tr>
+<tr><td class="n">15</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 7, red half up.</td><td class="n">45.5</td><td class="n">skip</td><td class="n">skip</td><td class="n">55</td><td class="n">+6</td><td class="n">57</td></tr>
+</tbody></table></div>
+<ul><li><strong>Good:</strong> One short lane. Low lift for the first layers.</li><li><strong>Watch out:</strong> Fewest points per layer, so loader speed sets the score. Two loose pins at about (24, 120) are in the lane.</li><li><strong>If it goes wrong:</strong> If there is no time for a full trip before 57 s, stop at R1.</li><li><strong>Ask the team:</strong> Can we load and place in under 6 s?</li></ul>
+</article>
+<article class="option" id="option-2">
+<h3>Option 2. Center shuttle (next)</h3>
+<p>Place the preload on the near red goal. Then carry one pin-and-cup set at a time to the center goal.</p>
+<figure><img alt="Field map. The robot places the preload at stop 1 near red goal R1, then goes back and forth on a diagonal between S and stop 2 beside the center goal." src="img/solo-programming-49e5b81c.png"><figcaption>Option 2. Stops in inches: S = (13, 134); 1 = (24, 110); 2 = (62, 82).</figcaption></figure>
+<div class="scroll"><table class="paces"><thead><tr><th>Pace</th><th class="n">Score</th><th class="n">Last placement</th><th class="n">Placements</th><th class="n">Distance</th><th class="n">Speed while driving</th><th class="n">Speed over run</th><th class="n">Highest place</th><th class="n">Clean run</th></tr></thead><tbody><tr><td>Careful</td><td class="n">48</td><td class="n">51 s</td><td class="n">4</td><td class="n">34 ft</td><td class="n">24 in/s</td><td class="n">8 in/s</td><td class="n">25.0 in</td><td class="n">70%</td></tr><tr><td>Middle</td><td class="n">59</td><td class="n">48 s</td><td class="n">5</td><td class="n">46 ft</td><td class="n">30 in/s</td><td class="n">12 in/s</td><td class="n">31.5 in</td><td class="n">63%</td></tr><tr><td>Fast</td><td class="n">81</td><td class="n">56 s</td><td class="n">7</td><td class="n">70 ft</td><td class="n">36 in/s</td><td class="n">15 in/s</td><td class="n">44.5 in</td><td class="n">51%</td></tr></tbody></table></div>
+<div class="scroll"><table class="steps full"><thead><tr><th class="n">Step</th><th>Do this</th><th class="n">Set-down height (in)</th><th class="n">Careful (s)</th><th class="n">Middle (s)</th><th class="n">Fast (s)</th><th class="n">Points</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Drive to 1 (24, 110). Place the preload pin on red goal R1, red half up.</td><td class="n">3.3</td><td class="n">7</td><td class="n">5</td><td class="n">4</td><td class="n">+5</td><td class="n">15</td></tr>
+<tr><td class="n">2</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">12</td><td class="n">9</td><td class="n">7</td><td class="n"></td><td class="n">15</td></tr>
+<tr><td class="n">3</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 1.</td><td class="n">12.0</td><td class="n">20</td><td class="n">14</td><td class="n">11</td><td class="n">+11</td><td class="n">26</td></tr>
+<tr><td class="n">4</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">27</td><td class="n">19</td><td class="n">15</td><td class="n"></td><td class="n">26</td></tr>
+<tr><td class="n">5</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 2.</td><td class="n">18.5</td><td class="n">36</td><td class="n">25</td><td class="n">20</td><td class="n">+11</td><td class="n">37</td></tr>
+<tr><td class="n">6</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">42</td><td class="n">30</td><td class="n">24</td><td class="n"></td><td class="n">37</td></tr>
+<tr><td class="n">7</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 3.</td><td class="n">25.0</td><td class="n">51</td><td class="n">37</td><td class="n">29</td><td class="n">+11</td><td class="n">48</td></tr>
+<tr><td class="n">8</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">42</td><td class="n">33</td><td class="n"></td><td class="n">48</td></tr>
+<tr><td class="n">9</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 4.</td><td class="n">31.5</td><td class="n">skip</td><td class="n">48</td><td class="n">38</td><td class="n">+11</td><td class="n">59</td></tr>
+<tr><td class="n">10</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">skip</td><td class="n">42</td><td class="n"></td><td class="n">59</td></tr>
+<tr><td class="n">11</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 5.</td><td class="n">38.0</td><td class="n">skip</td><td class="n">skip</td><td class="n">47</td><td class="n">+11</td><td class="n">70</td></tr>
+<tr><td class="n">12</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">skip</td><td class="n">51</td><td class="n"></td><td class="n">70</td></tr>
+<tr><td class="n">13</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 6.</td><td class="n">44.5</td><td class="n">skip</td><td class="n">skip</td><td class="n">56</td><td class="n">+11</td><td class="n">81</td></tr>
+</tbody></table></div>
+<ul><li><strong>Good:</strong> Best points per layer with one main path.</li><li><strong>Watch out:</strong> Long diagonal through loose pins at about (24, 120) and (48, 96). The stack gets tall.</li><li><strong>If it goes wrong:</strong> If the center stack looks shaky in practice, put the last sets on R1, as in Option 4.</li><li><strong>Ask the team:</strong> How straight is the 6th layer? Do we bump it when backing away?</li></ul>
+</article>
+<article class="option" id="option-3">
+<h3>Option 3. Big stack to center</h3>
+<p>Build a 3-layer stack on the robot at the loader, under the preload pin. Place it on the center goal all at once, then do it again. A smaller stack goes on the near red goal if there is time.</p>
+<figure><img alt="Field map. The robot loads a stack at S, drives the diagonal to stop 1 beside the center goal, returns, and later goes to stop 2 near red goal R1." src="img/solo-programming-7d844102.png"><figcaption>Option 3. Stops in inches: S = (13, 134); 1 = (62, 82); 2 = (24, 110).</figcaption></figure>
+<div class="scroll"><table class="paces"><thead><tr><th>Pace</th><th class="n">Score</th><th class="n">Last placement</th><th class="n">Placements</th><th class="n">Distance</th><th class="n">Speed while driving</th><th class="n">Speed over run</th><th class="n">Highest place</th><th class="n">Clean run</th></tr></thead><tbody><tr><td>Careful</td><td class="n">76</td><td class="n">55 s</td><td class="n">2</td><td class="n">18 ft</td><td class="n">26 in/s</td><td class="n">4 in/s</td><td class="n">31.5 in</td><td class="n">51%</td></tr><tr><td>Middle</td><td class="n">93</td><td class="n">56 s</td><td class="n">3</td><td class="n">26 ft</td><td class="n">30 in/s</td><td class="n">6 in/s</td><td class="n">31.5 in</td><td class="n">38%</td></tr><tr><td>Fast</td><td class="n">93</td><td class="n">43 s</td><td class="n">3</td><td class="n">26 ft</td><td class="n">35 in/s</td><td class="n">7 in/s</td><td class="n">31.5 in</td><td class="n">38%</td></tr></tbody></table></div>
+<div class="scroll"><table class="steps full"><thead><tr><th class="n">Step</th><th>Do this</th><th class="n">Set-down height (in)</th><th class="n">Careful (s)</th><th class="n">Middle (s)</th><th class="n">Fast (s)</th><th class="n">Points</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Stay at S (13, 134). Take cup (under preload), cup, pin, cup, pin, one at a time. Nest each one under the stack.</td><td class="n"></td><td class="n">15</td><td class="n">10</td><td class="n">8</td><td class="n"></td><td class="n">0</td></tr>
+<tr><td class="n">2</td><td>Drive to 1 (62, 82). Place the 3-layer stack on the center goal, layers 1 to 3.</td><td class="n">12.0</td><td class="n">23</td><td class="n">16</td><td class="n">12</td><td class="n">+33</td><td class="n">43</td></tr>
+<tr><td class="n">3</td><td>Drive to S (13, 134). Take cup, pin, cup, pin, cup, pin, one at a time. Nest each one under the stack.</td><td class="n"></td><td class="n">46</td><td class="n">32</td><td class="n">24</td><td class="n"></td><td class="n">43</td></tr>
+<tr><td class="n">4</td><td>Drive to 1 (62, 82). Place the 3-layer stack on the center goal, layers 4 to 6.</td><td class="n">31.5</td><td class="n">55</td><td class="n">38</td><td class="n">29</td><td class="n">+33</td><td class="n">76</td></tr>
+<tr><td class="n">5</td><td>Drive to S (13, 134). Take pin, cup, pin, cup, pin, one at a time. Nest each one under the stack.</td><td class="n"></td><td class="n">skip</td><td class="n">52</td><td class="n">40</td><td class="n"></td><td class="n">76</td></tr>
+<tr><td class="n">6</td><td>Drive to 2 (24, 110). Place the last stack (3 pins, 2 cups) on red goal R1, red half up.</td><td class="n">3.3</td><td class="n">skip</td><td class="n">56</td><td class="n">43</td><td class="n">+17</td><td class="n">93</td></tr>
+</tbody></table></div>
+<ul><li><strong>Good:</strong> Highest estimate and few drives.</li><li><strong>Watch out:</strong> The robot must nest cups and pins while it holds a stack. One drop can lose 33 points. If each piece takes 4 s to nest instead of 2 s, the middle score falls from 93 to 43.</li><li><strong>If it goes wrong:</strong> If loading is slow, place a shorter stack. Two layers on the center are still worth 22.</li><li><strong>Ask the team:</strong> Can our robot nest a cup and a pin while it holds a stack?</li></ul>
+</article>
+<article class="option" id="option-4">
+<h3>Option 4. Split goals</h3>
+<p>Place the preload on the near red goal, put three layers on the center goal, then finish on the near red goal.</p>
+<figure><img alt="Field map. The robot goes from S to stop 1 near R1, then between S and stop 2 at the center goal, and finishes at R1." src="img/solo-programming-49e5b81c.png"><figcaption>Option 4. Stops in inches: S = (13, 134); 1 = (24, 110); 2 = (62, 82).</figcaption></figure>
+<div class="scroll"><table class="paces"><thead><tr><th>Pace</th><th class="n">Score</th><th class="n">Last placement</th><th class="n">Placements</th><th class="n">Distance</th><th class="n">Speed while driving</th><th class="n">Speed over run</th><th class="n">Highest place</th><th class="n">Clean run</th></tr></thead><tbody><tr><td>Careful</td><td class="n">48</td><td class="n">51 s</td><td class="n">4</td><td class="n">34 ft</td><td class="n">24 in/s</td><td class="n">8 in/s</td><td class="n">25.0 in</td><td class="n">70%</td></tr><tr><td>Middle</td><td class="n">60</td><td class="n">55 s</td><td class="n">6</td><td class="n">47 ft</td><td class="n">28 in/s</td><td class="n">10 in/s</td><td class="n">25.0 in</td><td class="n">57%</td></tr><tr><td>Fast</td><td class="n">66</td><td class="n">51 s</td><td class="n">7</td><td class="n">51 ft</td><td class="n">31 in/s</td><td class="n">12 in/s</td><td class="n">25.0 in</td><td class="n">51%</td></tr></tbody></table></div>
+<div class="scroll"><table class="steps full"><thead><tr><th class="n">Step</th><th>Do this</th><th class="n">Set-down height (in)</th><th class="n">Careful (s)</th><th class="n">Middle (s)</th><th class="n">Fast (s)</th><th class="n">Points</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Drive to 1 (24, 110). Place the preload pin on red goal R1, red half up.</td><td class="n">3.3</td><td class="n">7</td><td class="n">5</td><td class="n">4</td><td class="n">+5</td><td class="n">15</td></tr>
+<tr><td class="n">2</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">12</td><td class="n">9</td><td class="n">7</td><td class="n"></td><td class="n">15</td></tr>
+<tr><td class="n">3</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 1.</td><td class="n">12.0</td><td class="n">20</td><td class="n">14</td><td class="n">11</td><td class="n">+11</td><td class="n">26</td></tr>
+<tr><td class="n">4</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">27</td><td class="n">19</td><td class="n">15</td><td class="n"></td><td class="n">26</td></tr>
+<tr><td class="n">5</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 2.</td><td class="n">18.5</td><td class="n">36</td><td class="n">25</td><td class="n">20</td><td class="n">+11</td><td class="n">37</td></tr>
+<tr><td class="n">6</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">42</td><td class="n">30</td><td class="n">24</td><td class="n"></td><td class="n">37</td></tr>
+<tr><td class="n">7</td><td>Drive to 2 (62, 82). Add the set to the center goal as layer 3.</td><td class="n">25.0</td><td class="n">51</td><td class="n">37</td><td class="n">29</td><td class="n">+11</td><td class="n">48</td></tr>
+<tr><td class="n">8</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">42</td><td class="n">33</td><td class="n"></td><td class="n">48</td></tr>
+<tr><td class="n">9</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 1, red half up.</td><td class="n">6.5</td><td class="n">skip</td><td class="n">46</td><td class="n">37</td><td class="n">+6</td><td class="n">54</td></tr>
+<tr><td class="n">10</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">50</td><td class="n">40</td><td class="n"></td><td class="n">54</td></tr>
+<tr><td class="n">11</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 2, red half up.</td><td class="n">13.0</td><td class="n">skip</td><td class="n">55</td><td class="n">44</td><td class="n">+6</td><td class="n">60</td></tr>
+<tr><td class="n">12</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">skip</td><td class="n">47</td><td class="n"></td><td class="n">60</td></tr>
+<tr><td class="n">13</td><td>Drive to 1 (24, 110). Add the set to red goal R1 as layer 3, red half up.</td><td class="n">19.5</td><td class="n">skip</td><td class="n">skip</td><td class="n">51</td><td class="n">+6</td><td class="n">66</td></tr>
+</tbody></table></div>
+<ul><li><strong>Good:</strong> Works with a short lift. Points sit on two goals, so one fall does not lose everything.</li><li><strong>Watch out:</strong> Two paths to tune. Both cross loose pins.</li><li><strong>If it goes wrong:</strong> If time is short, skip the last trip to R1. It is worth 6.</li><li><strong>Ask the team:</strong> At what height does our lift get slow or shaky?</li></ul>
+</article>
+<article class="option" id="option-5">
+<h3>Option 5. Field lap, no loader</h3>
+<p>Place the preload on the near red goal. Then collect the four pin-and-cup sets that start at the walls and stack them on the center.</p>
+<figure><img alt="Field map. The robot visits the four wall sets W1, W2, W3 and W4 in turn and returns to the center goal after each one." src="img/solo-programming-5db7a615.png"><figcaption>Option 5. Stops in inches: S = (13, 134); 1 = (24, 110); 2 = (15, 108); 3 = (34, 114); 4 = (62, 82); 5 = (34, 30); 6 = (15, 36); 7 = (62, 62); 8 = (110, 30); 9 = (129, 36); 10 = (82, 62); 11 = (110, 114); 12 = (129, 108); 13 = (82, 82).</figcaption></figure>
+<div class="scroll"><table class="paces"><thead><tr><th>Pace</th><th class="n">Score</th><th class="n">Last placement</th><th class="n">Placements</th><th class="n">Distance</th><th class="n">Speed while driving</th><th class="n">Speed over run</th><th class="n">Highest place</th><th class="n">Clean run</th></tr></thead><tbody><tr><td>Careful</td><td class="n">37</td><td class="n">40 s</td><td class="n">3</td><td class="n">20 ft</td><td class="n">18 in/s</td><td class="n">6 in/s</td><td class="n">18.5 in</td><td class="n">77%</td></tr><tr><td>Middle</td><td class="n">59</td><td class="n">56 s</td><td class="n">5</td><td class="n">43 ft</td><td class="n">23 in/s</td><td class="n">9 in/s</td><td class="n">31.5 in</td><td class="n">63%</td></tr><tr><td>Fast</td><td class="n">59</td><td class="n">45 s</td><td class="n">5</td><td class="n">43 ft</td><td class="n">26 in/s</td><td class="n">12 in/s</td><td class="n">31.5 in</td><td class="n">63%</td></tr></tbody></table></div>
+<div class="scroll"><table class="steps full"><thead><tr><th class="n">Step</th><th>Do this</th><th class="n">Set-down height (in)</th><th class="n">Careful (s)</th><th class="n">Middle (s)</th><th class="n">Fast (s)</th><th class="n">Points</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Drive to 1 (24, 110). Place the preload pin on red goal R1, red half up.</td><td class="n">3.3</td><td class="n">7</td><td class="n">5</td><td class="n">4</td><td class="n">+5</td><td class="n">15</td></tr>
+<tr><td class="n">2</td><td>Drive to 2 (15, 108). Take the pin-and-cup set at W1.</td><td class="n"></td><td class="n">13</td><td class="n">9</td><td class="n">7</td><td class="n"></td><td class="n">15</td></tr>
+<tr><td class="n">3</td><td>Drive through 3 (34, 114) to 4 (62, 82). Add the set to the center goal as layer 1.</td><td class="n">12.0</td><td class="n">22</td><td class="n">16</td><td class="n">12</td><td class="n">+11</td><td class="n">26</td></tr>
+<tr><td class="n">4</td><td>Drive through 5 (34, 30) to 6 (15, 36). Take the pin-and-cup set at W2.</td><td class="n"></td><td class="n">31</td><td class="n">22</td><td class="n">18</td><td class="n"></td><td class="n">26</td></tr>
+<tr><td class="n">5</td><td>Drive through 5 (34, 30) to 7 (62, 62). Add the set to the center goal as layer 2.</td><td class="n">18.5</td><td class="n">40</td><td class="n">29</td><td class="n">23</td><td class="n">+11</td><td class="n">37</td></tr>
+<tr><td class="n">6</td><td>Drive through 8 (110, 30) to 9 (129, 36). Take the pin-and-cup set at W3.</td><td class="n"></td><td class="n">skip</td><td class="n">36</td><td class="n">28</td><td class="n"></td><td class="n">37</td></tr>
+<tr><td class="n">7</td><td>Drive through 8 (110, 30) to 10 (82, 62). Add the set to the center goal as layer 3.</td><td class="n">25.0</td><td class="n">skip</td><td class="n">43</td><td class="n">34</td><td class="n">+11</td><td class="n">48</td></tr>
+<tr><td class="n">8</td><td>Drive through 11 (110, 114) to 12 (129, 108). Take the pin-and-cup set at W4.</td><td class="n"></td><td class="n">skip</td><td class="n">49</td><td class="n">39</td><td class="n"></td><td class="n">48</td></tr>
+<tr><td class="n">9</td><td>Drive through 11 (110, 114) to 13 (82, 82). Add the set to the center goal as layer 4.</td><td class="n">31.5</td><td class="n">skip</td><td class="n">56</td><td class="n">45</td><td class="n">+11</td><td class="n">59</td></tr>
+</tbody></table></div>
+<ul><li><strong>Good:</strong> No waiting for a person at the loader.</li><li><strong>Watch out:</strong> It crosses the whole field, so position drift matters most. Each wall set stands between two cups, so pickup is tight. An 18 in robot also runs into all eight pairs of loose pins on the floor.</li><li><strong>If it goes wrong:</strong> If the robot is late or off its path, skip W4 and then W3. Each one is worth 11.</li><li><strong>Ask the team:</strong> Can the intake take the middle piece without tipping the cups beside it?</li></ul>
+</article>
+<article class="option" id="option-6">
+<h3>Option 6. Neutral goal + roller</h3>
+<p>Place the preload on neutral goal 1, turn its roller to red, then keep building on that goal.</p>
+<figure><img alt="Field map. The robot goes from S along the top wall to neutral goal N1, turns the neutral roller, then goes back and forth to the loader." src="img/solo-programming-928f40eb.png"><figcaption>Option 6. Stops in inches: S = (13, 134); 1 = (58, 126); 2 = (54, 135); 3 = (72, 135).</figcaption></figure>
+<div class="scroll"><table class="paces"><thead><tr><th>Pace</th><th class="n">Score</th><th class="n">Last placement</th><th class="n">Placements</th><th class="n">Distance</th><th class="n">Speed while driving</th><th class="n">Speed over run</th><th class="n">Highest place</th><th class="n">Clean run</th></tr></thead><tbody><tr><td>Careful</td><td class="n">33</td><td class="n">55 s</td><td class="n">4</td><td class="n">30 ft</td><td class="n">19 in/s</td><td class="n">7 in/s</td><td class="n">22.0 in</td><td class="n">66%</td></tr><tr><td>Middle</td><td class="n">39</td><td class="n">50 s</td><td class="n">5</td><td class="n">38 ft</td><td class="n">24 in/s</td><td class="n">9 in/s</td><td class="n">28.5 in</td><td class="n">60%</td></tr><tr><td>Fast</td><td class="n">51</td><td class="n">56 s</td><td class="n">7</td><td class="n">53 ft</td><td class="n">29 in/s</td><td class="n">11 in/s</td><td class="n">41.5 in</td><td class="n">49%</td></tr></tbody></table></div>
+<div class="scroll"><table class="steps full"><thead><tr><th class="n">Step</th><th>Do this</th><th class="n">Set-down height (in)</th><th class="n">Careful (s)</th><th class="n">Middle (s)</th><th class="n">Fast (s)</th><th class="n">Points</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Drive to 1 (58, 126). Place the preload pin on neutral goal N1, red half up.</td><td class="n">5.8</td><td class="n">7</td><td class="n">5</td><td class="n">4</td><td class="n">+5</td><td class="n">15</td></tr>
+<tr><td class="n">2</td><td>Drive through 2 (54, 135) to 3 (72, 135). Turn neutral roller 1 to red.</td><td class="n"></td><td class="n">13</td><td class="n">9</td><td class="n">7</td><td class="n"></td><td class="n">15</td></tr>
+<tr><td class="n">3</td><td>Drive through 2 (54, 135) to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">20</td><td class="n">14</td><td class="n">12</td><td class="n"></td><td class="n">15</td></tr>
+<tr><td class="n">4</td><td>Drive to 1 (58, 126). Add the set to neutral goal N1 as layer 1, red half up.</td><td class="n">9.0</td><td class="n">27</td><td class="n">20</td><td class="n">16</td><td class="n">+6</td><td class="n">21</td></tr>
+<tr><td class="n">5</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">33</td><td class="n">24</td><td class="n">19</td><td class="n"></td><td class="n">21</td></tr>
+<tr><td class="n">6</td><td>Drive to 1 (58, 126). Add the set to neutral goal N1 as layer 2, red half up.</td><td class="n">15.5</td><td class="n">41</td><td class="n">30</td><td class="n">23</td><td class="n">+6</td><td class="n">27</td></tr>
+<tr><td class="n">7</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">47</td><td class="n">34</td><td class="n">27</td><td class="n"></td><td class="n">27</td></tr>
+<tr><td class="n">8</td><td>Drive to 1 (58, 126). Add the set to neutral goal N1 as layer 3, red half up.</td><td class="n">22.0</td><td class="n">55</td><td class="n">40</td><td class="n">31</td><td class="n">+6</td><td class="n">33</td></tr>
+<tr><td class="n">9</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">44</td><td class="n">35</td><td class="n"></td><td class="n">33</td></tr>
+<tr><td class="n">10</td><td>Drive to 1 (58, 126). Add the set to neutral goal N1 as layer 4, red half up.</td><td class="n">28.5</td><td class="n">skip</td><td class="n">50</td><td class="n">40</td><td class="n">+6</td><td class="n">39</td></tr>
+<tr><td class="n">11</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">skip</td><td class="n">43</td><td class="n"></td><td class="n">39</td></tr>
+<tr><td class="n">12</td><td>Drive to 1 (58, 126). Add the set to neutral goal N1 as layer 5, red half up.</td><td class="n">35.0</td><td class="n">skip</td><td class="n">skip</td><td class="n">48</td><td class="n">+6</td><td class="n">45</td></tr>
+<tr><td class="n">13</td><td>Drive to S (13, 134). Take the next pin-and-cup set.</td><td class="n"></td><td class="n">skip</td><td class="n">skip</td><td class="n">51</td><td class="n"></td><td class="n">45</td></tr>
+<tr><td class="n">14</td><td>Drive to 1 (58, 126). Add the set to neutral goal N1 as layer 6, red half up.</td><td class="n">41.5</td><td class="n">skip</td><td class="n">skip</td><td class="n">56</td><td class="n">+6</td><td class="n">51</td></tr>
+</tbody></table></div>
+<ul><li><strong>Good:</strong> Practices a roller, which matters in alliance matches.</li><li><strong>Watch out:</strong> The same 6 points a layer as Option 1, but farther. The roller turn itself scores 0. The lane clips the loose pins at about (24, 120), and there is no room to spin beside the roller.</li><li><strong>If it goes wrong:</strong> If the roller turn fails, keep going with red halves up. Red scores on a neutral goal without the roller.</li><li><strong>Ask the team:</strong> Is the practice worth more to us than the lost solo points?</li></ul>
+</article>
+
+</section>
+<section id="robot">
+<h2>What the robot needs</h2>
+<h3>Lift height</h3>
+<p>This is how high the bottom of the new cup must be when you set it down. It depends on how much each layer adds, so measure that first.</p>
+<div class="scroll"><table><thead><tr><th>Layer</th><th class="n">Red goal, 6.5 in layers</th><th class="n">Red goal, 4 in layers</th><th class="n">Center, 6.5 in layers</th><th class="n">Center, 4 in layers</th></tr></thead><tbody>
+<tr><td>1</td><td class="n">6.5 in</td><td class="n">6.5 in</td><td class="n">12.0 in</td><td class="n">12.0 in</td></tr><tr><td>2</td><td class="n">13.0 in</td><td class="n">10.5 in</td><td class="n">18.5 in</td><td class="n">16.0 in</td></tr><tr><td>3</td><td class="n">19.5 in</td><td class="n">14.5 in</td><td class="n">25.0 in</td><td class="n">20.0 in</td></tr><tr><td>4</td><td class="n">26.0 in</td><td class="n">18.5 in</td><td class="n">31.5 in</td><td class="n">24.0 in</td></tr><tr><td>5</td><td class="n">32.5 in</td><td class="n">22.5 in</td><td class="n">38.0 in</td><td class="n">28.0 in</td></tr><tr><td>6</td><td class="n">39.0 in</td><td class="n">26.5 in</td><td class="n">44.5 in</td><td class="n">32.0 in</td></tr></tbody></table></div>
+<p class="note">Goal heights are about 3.25 in (red) and 8.77 in (center), from 1.5.2. We added half a pin, 3.25 in. Allow extra to clear the stack.</p>
+<h3>Other needs</h3>
+<ul>
+<li>Take a pin-and-cup set from the loader and keep it upright.</li>
+<li>Keep the lift from dropping onto the stack when the code ends.</li>
+</ul>
+</section>
+<section id="checklist">
+<h2>Match checklist</h2><ul class="check"><li><label><input type="checkbox"><span>Battery is charged to the level your tests showed you need.</span></label></li><li><label><input type="checkbox"><span>Robot fits in 18 x 18 x 18 in and touches red loader LA (3.2.2).</span></label></li><li><label><input type="checkbox"><span>Robot touches the yellow/red preload pin, and no other pin or cup (3.2.2, 3.2.3).</span></label></li><li><label><input type="checkbox"><span>If the robot does not fit beside the loose pins, ask the referee to adjust the pieces (Q&amp;A #18).</span></label></li><li><label><input type="checkbox"><span>The right program is selected, and a teammate has read its name out loud.</span></label></li><li><label><input type="checkbox"><span>Sensors are ready and the robot is still.</span></label></li><li><label><input type="checkbox"><span>Loader is down and empty. The first set is in a student's hand, clear half of the cup down, red half of the pin up.</span></label></li><li><label><input type="checkbox"><span>Everyone on the drive team has eye protection (3.2.4).</span></label></li><li><label><input type="checkbox"><span>The referee knows how you will signal an early stop (3.3.6).</span></label></li><li><label><input type="checkbox"><span>Everyone knows which button is <strong>start</strong> and which is <strong>stop</strong>.</span></label></li><li><label><input type="checkbox"><span>Controller is on the ground or the event's table.</span></label></li><li><label><input type="checkbox"><span>Timer starts: one <strong>start press</strong>, then hands off.</span></label></li><li><label><input type="checkbox"><span>Loader student lets go before the robot touches the set.</span></label></li><li><label><input type="checkbox"><span>One person watches the clock. If the robot is still moving near 60 s: <strong>stop press</strong>.</span></label></li><li><label><input type="checkbox"><span>Everything is still at 0. Check the count with the referee before you leave.</span></label></li></ul>
+</section>
+<section id="practice">
+<h2>Practice tests</h2>
+<p>Our times are guesses. Run these and write in your own numbers.</p>
+<div class="scroll"><table class="tests"><thead><tr><th>Test</th><th class="n">We assumed</th><th>Try 1</th><th>Try 2</th><th>Try 3</th></tr></thead><tbody>
+<tr><td>Drive S to stop 1, 26 in</td><td class="n">1.6 s careful, 1.3 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Drive S to stop 2 at the center, 71 in</td><td class="n">2.8 s careful, 2.3 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Turn 135 degrees</td><td class="n">1.4 s careful, 0.9 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Settle after a drive</td><td class="n">0.4 s careful, 0.2 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Take one set from the loader</td><td class="n">2.2 s careful, 1.5 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Place at 6.5 in and back clear</td><td class="n">3.3 s careful, 2.2 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Place at 19.5 in and back clear</td><td class="n">3.9 s careful, 2.6 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Place at 31.5 in and back clear</td><td class="n">4.4 s careful, 2.9 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Full trip for layer 3 on R1</td><td class="n">13.0 s careful, 9.1 s middle</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Height added by one cup and pin</td><td class="n">6.5 in</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Student puts a new set in the loader</td><td class="n">Ready before the robot is back</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Back away from the loader far enough to turn</td><td class="n">Not included</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Time to push the two loose pins out of the lane</td><td class="n">Not included</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Pickups and placements that work, out of 20</td><td class="n">19 (95%)</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Distance from the planned spot after 60 s</td><td class="n">No guess</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Finish time on a half-charged battery, compared with full</td><td class="n">No guess</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Time from start press to first motion</td><td class="n">0 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr><tr><td>Clock when all motion stops</td><td class="n">57 s or earlier</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table></div>
+<p>Before you use a routine at an event, run it 20 times from a fresh setup. Write down each failure and its cause. What failed most often?</p>
+</section>
+<section id="open"><h2>Not settled</h2>
+<h3>Measure ourselves</h3>
+<ul><li>Real robot size: 18 in here, 16 in in the alliance plan.</li><li>Real layer height: 6.5 in here, or 4 in by another guess.</li><li>Every time in the practice table.</li></ul>
+<h3>Not checked</h3>
+<ul><li>No route here has been driven on a real field.</li></ul>
+</section>
+</main>
+<footer>
+  <p>Unofficial study guide, made with AI help. Not affiliated with or endorsed by the REC Foundation or VEX Robotics. Rules are paraphrased, so the <a href="https://games.recf.org/achieve/3.0">official manual</a> and <a href="https://games.recf.org/achieve/qa">Q&amp;A</a> always win.</p>
+  <p>Students: do not copy this into an engineering notebook. Notebook work must be your own.</p>
+</footer>
+
+<script>
+/* Open closed details for printing, then close them again */
+addEventListener("beforeprint",()=>document.querySelectorAll("details:not([open])").forEach(d=>{d.open=true;d.dataset.p=1}));
+addEventListener("afterprint",()=>document.querySelectorAll("details[data-p]").forEach(d=>{d.open=false;delete d.dataset.p}));
+</script>
+</body>
+</html>

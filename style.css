@@ -46,4 +46,8 @@ footer{padding-top:20px;padding-bottom:40px}
 .site a:hover,.site a[aria-current]{text-decoration:underline;text-underline-offset:4px}
 .site a:focus-visible{outline-color:#fff;outline-offset:-4px}
 main a,footer a{color:var(--ink)}
-@media print{.site{display:none}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs a{border:1px solid var(--ink);padding:8px 16px;color:var(--ink);text-decoration:none}
+.tabs a:hover{text-decoration:underline}
+.tabs a[aria-current]{background:var(--ink);color:#fff}
+@media print{.site,.tabs{display:none}}

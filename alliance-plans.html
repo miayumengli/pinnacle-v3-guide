@@ -24,14 +24,14 @@ th.n{white-space:normal}
 .line{display:inline-block;border-bottom:1px solid var(--ink);min-width:110px}
 </style>
 </head>
-<body>
+<body class="alliance">
 <div class="site"><div><a href="index.html">Home</a><a href="alliance.html" aria-current="true">Alliance</a><a href="solo-driving.html">Solo driving</a><a href="solo-programming.html">Solo programming</a></div></div>
 
 <header>
   <h1>Alliance matches: strategy planning</h1>
   <p class="sub">RECF Achieve: Pinnacle, manual v3.0 (2026-11-10). Written 2026-12-24.</p>
   <p>We suggest building safe stacks at home first, then placing two more stacks after 90 seconds, when nobody may take them off. Everything here is written for the red alliance. If you are blue, turn the maps halfway around and swap the two alliance names. Clock times count up from the start of the match.</p>
-  <div class="tabs"><a href="alliance.html">Rules and scoring</a><a href="alliance-plans.html" aria-current="page">Strategy Planning</a></div>
+  <div class="tabs"><a href="alliance.html">Rules and Scoring</a><a href="alliance-plans.html" aria-current="page">Strategy Planning</a></div>
 </header>
 <nav aria-label="Sections"><div>
   <a href="#plan">Suggested plan</a><a href="#options">Alternative plans</a><a href="#robot">Robot needs</a><a href="#checklist">Match checklist</a><a href="#practice">Practice tests</a><a href="#open">Not settled</a>
@@ -43,8 +43,8 @@ th.n{white-space:normal}
 <ul><li>The robot is 16 x 16 in.</li><li>Each layer of a stack (one cup and one pin) adds 6.5 in. Another guess is 4 in. We have not measured it yet. At 4 in the plan takes about the same time, and the highest placement drops from 29 in to 19 in.</li><li>Times are estimates: 50 in/s top speed, 2 s to take and nest one piece, about 2 to 3 s to place. No robot has run this plan.</li><li>Blue does nothing. We assume N1 and N2 are empty, and the yellow pin is still on the center goal.</li><li>&#8220;Hard to undo&#8221; counts red halfpins and cups on our red goals, both robots parked, and the red halfpins placed after 90 s, minus the top one on each goal.</li></ul>
 </div>
 <div class="maps">
-<figure><img alt="Field map for auto. Robot A drives from the upper loader LA to red goal R1. Robot B drives from the lower loader LB to red goal R2, then to the red roller on the left wall." src="img/alliance-12f86589.png"><figcaption>Auto, 0 to 15 s. Solid line: robot A. Dashed line: robot B. A thick bar marks the robot&#8217;s front.</figcaption></figure>
-<figure><img alt="Field map for driver control. Robot A goes to red goal R1, neutral goal N1 and its roller, then the center goal C. Robot B goes to red goal R2 twice, then neutral goal N2 and its roller. Both go back to their own loader between trips." src="img/alliance-d7e9162c.png"><figcaption>Driver control, 15 to 120 s. The number after A or B is the trip. Black dots are goals, wall bars are rollers. Drive around loose floor pieces.</figcaption></figure>
+<figure><a class="zoom" href="img/alliance-c82fe7cc.png"><img alt="Field map for auto. Robot A drives from the upper loader LA to red goal R1. Robot B drives from the lower loader LB to red goal R2, then to the red roller on the left wall." src="img/alliance-c82fe7cc.png"></a><figcaption>Auto, 0 to 15 s. Solid line: robot A. Dashed line: robot B. A thick bar marks the robot&#8217;s front.</figcaption></figure>
+<figure><a class="zoom" href="img/alliance-adf0a4ea.png"><img alt="Field map for driver control. Robot A goes to red goal R1, neutral goal N1 and its roller, then the center goal C. Robot B goes to red goal R2 twice, then neutral goal N2 and its roller. Both go back to their own loader between trips." src="img/alliance-adf0a4ea.png"></a><figcaption>Driver control, 15 to 120 s. The number after A or B is the trip. Large dots are goals. Yellow bars on the walls are rollers, which all start yellow. Drive around loose floor pieces.</figcaption></figure>
 </div>
 <div class="scroll"><table><thead><tr><th>Step</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
 <tr><td>Auto 1</td><td>A: at the loader, take a pinnacle, a cup and a pin. Nest each one under the preload. B: take one pinnacle and nest it.</td><td class="n">0&#8211;6</td><td class="n">0</td></tr>
@@ -79,17 +79,17 @@ th.n{white-space:normal}
 <li>Auto plans 1, 2 and 3 use the same route. So do 5 and 6. Only the loading changes.</li>
 <li>Most routes brush loose floor pins, mainly the pairs between each loader and its red goal. A bump can turn the robot, so test with the pins in place.</li></ul></div>
 <h3>Auto</h3>
-<div class="scroll"><table><thead><tr><th>Option</th><th class="n">Points</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th>Best for</th></tr></thead><tbody>
-<tr><td><a href="#auto-1">1. Starter</a></td><td class="n">10</td><td>No</td><td class="n">5.3 / 10.1</td><td>A first program and a backup</td></tr>
-<tr class="pick"><td><a href="#auto-2">2. Safe RP</a></td><td class="n">28</td><td>Yes</td><td class="n">11.3 / 12.1</td><td>Most matches</td></tr>
-<tr><td><a href="#auto-3">3. One stacker</a></td><td class="n">23</td><td>Yes</td><td class="n">13.3 / 10.1</td><td>A partner that can&#8217;t stack</td></tr>
-<tr><td><a href="#auto-4">4. Neutral goal and two rollers</a></td><td class="n">27</td><td>Very tight</td><td class="n">12.4 / 14.1</td><td>Blue leaves the neutral goals alone</td></tr>
-<tr><td><a href="#auto-5">5. Center first</a></td><td class="n">43</td><td>Yes</td><td class="n">11.4 / 12.1</td><td>A lift that reaches the center goal</td></tr>
-<tr><td><a href="#auto-6">6. Center tower</a></td><td class="n">54</td><td>Only if faster</td><td class="n">15.4 / 12.1</td><td>A stretch goal</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Option</th><th class="n">Points</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th>Best for</th></tr></thead><tbody>
+<tr><td><a href="#auto-1">1. Starter</a></td><td class="n" data-l="Points">10</td><td data-l="Auto RP">No</td><td class="n" data-l="Finish A / B (s)">5.3 / 10.1</td><td data-l="Best for">A first program and a backup</td></tr>
+<tr class="pick"><td><a href="#auto-2">2. Safe RP</a></td><td class="n" data-l="Points">28</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">11.3 / 12.1</td><td data-l="Best for">Most matches</td></tr>
+<tr><td><a href="#auto-3">3. One stacker</a></td><td class="n" data-l="Points">23</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">13.3 / 10.1</td><td data-l="Best for">A partner that can&#8217;t stack</td></tr>
+<tr><td><a href="#auto-4">4. Neutral goal and two rollers</a></td><td class="n" data-l="Points">27</td><td data-l="Auto RP">Very tight</td><td class="n" data-l="Finish A / B (s)">12.4 / 14.1</td><td data-l="Best for">Blue leaves the neutral goals alone</td></tr>
+<tr><td><a href="#auto-5">5. Center first</a></td><td class="n" data-l="Points">43</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">11.4 / 12.1</td><td data-l="Best for">A lift that reaches the center goal</td></tr>
+<tr><td><a href="#auto-6">6. Center tower</a></td><td class="n" data-l="Points">54</td><td data-l="Auto RP">Only if faster</td><td class="n" data-l="Finish A / B (s)">15.4 / 12.1</td><td data-l="Best for">A stretch goal</td></tr>
 </tbody></table></div>
 <p class="note">Our cut-off is 14 s, which leaves 1 s spare. Option 6 runs past 15 s at our planned speed, so it would score 11.</p>
 <details open id="auto-1"><summary>Auto 1. Starter</summary><ul><li>Each robot places its preload on its own red goal. B turns the red roller.</li><li>No cups, so no Auto RP. Get this working first.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 1. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-12f86589.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-c82fe7cc.png"><img width="799" height="1122" alt="Field map for auto option 1. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-c82fe7cc.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
 <tr><td>A</td><td>Drive 29 in and face the next target</td><td class="n">0.0&#8211;3.2</td><td class="n"></td></tr>
@@ -100,16 +100,16 @@ th.n{white-space:normal}
 <tr><td>B2</td><td>Turn red roller to red</td><td class="n">8.6&#8211;10.1</td><td class="n">0</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">10</td><td>No</td><td class="n">7.3 / 13.9</td><td class="n">13 / 13</td><td class="n">2.5 / 4.9</td></tr>
-<tr><td>Plan</td><td class="n">10</td><td>No</td><td class="n">5.3 / 10.1</td><td class="n">16 / 16</td><td class="n">2.5 / 4.9</td></tr>
-<tr><td>Fast</td><td class="n">10</td><td>No</td><td class="n">4.3 / 8.1</td><td class="n">19 / 19</td><td class="n">2.5 / 4.9</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points by 15 s">10</td><td data-l="Auto RP">No</td><td class="n" data-l="Finish A / B (s)">7.3 / 13.9</td><td class="n" data-l="Average driving speed A / B (in/s)">13 / 13</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points by 15 s">10</td><td data-l="Auto RP">No</td><td class="n" data-l="Finish A / B (s)">5.3 / 10.1</td><td class="n" data-l="Average driving speed A / B (in/s)">16 / 16</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points by 15 s">10</td><td data-l="Auto RP">No</td><td class="n" data-l="Finish A / B (s)">4.3 / 8.1</td><td class="n" data-l="Average driving speed A / B (in/s)">19 / 19</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (14.1, 106.6) facing 313&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
 <p><strong>Test first:</strong> Does this work 20 times out of 20 before we add anything?</p>
 </details>
 <details open id="auto-2"><summary>Auto 2. Safe RP (our pick)</summary><ul><li>Each robot builds a stack at its loader and places it once. Blue may not touch our red goals.</li><li>It has one spare halfpin but no spare cup, so a dropped cup loses the RP.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 2. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-12f86589.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-c82fe7cc.png"><img width="799" height="1122" alt="Field map for auto option 2. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-c82fe7cc.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
 <tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
@@ -124,16 +124,16 @@ th.n{white-space:normal}
 <tr><td>B2</td><td>Turn red roller to red</td><td class="n">10.6&#8211;12.1</td><td class="n">0</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">11</td><td>Too late</td><td class="n">16.3 / 16.9</td><td class="n">13 / 13</td><td class="n">2.5 / 4.9</td></tr>
-<tr><td>Plan</td><td class="n">28</td><td>Yes</td><td class="n">11.3 / 12.1</td><td class="n">16 / 16</td><td class="n">2.5 / 4.9</td></tr>
-<tr><td>Fast</td><td class="n">28</td><td>Yes</td><td class="n">8.8 / 9.6</td><td class="n">19 / 19</td><td class="n">2.5 / 4.9</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points by 15 s">11</td><td data-l="Auto RP">Too late</td><td class="n" data-l="Finish A / B (s)">16.3 / 16.9</td><td class="n" data-l="Average driving speed A / B (in/s)">13 / 13</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points by 15 s">28</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">11.3 / 12.1</td><td class="n" data-l="Average driving speed A / B (in/s)">16 / 16</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points by 15 s">28</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">8.8 / 9.6</td><td class="n" data-l="Average driving speed A / B (in/s)">19 / 19</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (14.1, 106.6) facing 313&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
 <p><strong>Test first:</strong> How fast can we nest one piece at the loader, 20 tries in a row?</p>
 </details>
 <details open id="auto-3"><summary>Auto 3. One stacker</summary><ul><li>A builds 3 pins and 3 cups for R1. B places its preload and turns the red roller.</li><li>The last cup goes on top of the stack, which needs a different motion.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 3. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-12f86589.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-c82fe7cc.png"><img width="799" height="1122" alt="Field map for auto option 3. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-c82fe7cc.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
 <tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
@@ -148,16 +148,16 @@ th.n{white-space:normal}
 <tr><td>B2</td><td>Turn red roller to red</td><td class="n">8.6&#8211;10.1</td><td class="n">0</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">5</td><td>Too late</td><td class="n">19.3 / 13.9</td><td class="n">13 / 13</td><td class="n">2.5 / 4.9</td></tr>
-<tr><td>Plan</td><td class="n">23</td><td>Yes</td><td class="n">13.3 / 10.1</td><td class="n">16 / 16</td><td class="n">2.5 / 4.9</td></tr>
-<tr><td>Fast</td><td class="n">23</td><td>Yes</td><td class="n">10.3 / 8.1</td><td class="n">19 / 19</td><td class="n">2.5 / 4.9</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points by 15 s">5</td><td data-l="Auto RP">Too late</td><td class="n" data-l="Finish A / B (s)">19.3 / 13.9</td><td class="n" data-l="Average driving speed A / B (in/s)">13 / 13</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points by 15 s">23</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">13.3 / 10.1</td><td class="n" data-l="Average driving speed A / B (in/s)">16 / 16</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points by 15 s">23</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">10.3 / 8.1</td><td class="n" data-l="Average driving speed A / B (in/s)">19 / 19</td><td class="n" data-l="Distance A / B (ft)">2.5 / 4.9</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (14.1, 106.6) facing 313&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
 <p><strong>Test first:</strong> Can our lift carry a 3-pin stack 30 in without tipping?</p>
 </details>
 <details open id="auto-4"><summary>Auto 4. Neutral goal and two rollers</summary><ul><li>A places 2 pins and 1 cup on N1 and turns that roller. B places 2 pins and 2 cups on R2 and turns the red roller.</li><li><b>The stack must fit what is on the goal.</b> Blue can reach this goal in auto too, and the robot follows a fixed routine. If blue got there first, our stack may not nest. This route needs N1 to be empty.</li><li>B finishes at 14.1 s, past our cut-off.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 4. Robot A starts at loader LA and goes to N1, then neutral roller 1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-88ae9728.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-b415146c.png"><img width="799" height="1122" alt="Field map for auto option 4. Robot A starts at loader LA and goes to N1, then neutral roller 1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-b415146c.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
 <tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
@@ -173,16 +173,16 @@ th.n{white-space:normal}
 <tr><td>B2</td><td>Turn red roller to red</td><td class="n">12.6&#8211;14.1</td><td class="n">0</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">26</td><td>Too late</td><td class="n">17.4 / 19.9</td><td class="n">14 / 13</td><td class="n">4.8 / 4.9</td></tr>
-<tr><td>Plan</td><td class="n">27</td><td>Very tight</td><td class="n">12.4 / 14.1</td><td class="n">17 / 16</td><td class="n">4.8 / 4.9</td></tr>
-<tr><td>Fast</td><td class="n">27</td><td>Yes</td><td class="n">9.8 / 11.1</td><td class="n">20 / 19</td><td class="n">4.8 / 4.9</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points by 15 s">26</td><td data-l="Auto RP">Too late</td><td class="n" data-l="Finish A / B (s)">17.4 / 19.9</td><td class="n" data-l="Average driving speed A / B (in/s)">14 / 13</td><td class="n" data-l="Distance A / B (ft)">4.8 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points by 15 s">27</td><td data-l="Auto RP">Very tight</td><td class="n" data-l="Finish A / B (s)">12.4 / 14.1</td><td class="n" data-l="Average driving speed A / B (in/s)">17 / 16</td><td class="n" data-l="Distance A / B (ft)">4.8 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points by 15 s">27</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">9.8 / 11.1</td><td class="n" data-l="Average driving speed A / B (in/s)">20 / 19</td><td class="n" data-l="Distance A / B (ft)">4.8 / 4.9</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A0 (11.5, 135.2) facing 180&#176;; A1 (59.5, 128.0) facing 327&#176;; A2 (62.0, 135.9) facing 90&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
 <p><strong>Test first:</strong> What do most opponents do at the neutral rollers in auto?</p>
 </details>
 <details open id="auto-5"><summary>Auto 5. Center first</summary><ul><li>A places 2 pins and 2 cups on the center goal. B does the same job as in option 2.</li><li><b>The stack must fit what is on the goal.</b> Blue can reach this goal in auto too, and the robot follows a fixed routine. If blue got there first, our stack may not nest. This route needs the starting yellow pin to be on top.</li><li>If blue ties us there, we lose the yellow and cup points.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 5. Robot A starts at loader LA and goes to C. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-d55b2759.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-12aa1c20.png"><img width="799" height="1122" alt="Field map for auto option 5. Robot A starts at loader LA and goes to C. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-12aa1c20.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
 <tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
@@ -196,16 +196,16 @@ th.n{white-space:normal}
 <tr><td>B2</td><td>Turn red roller to red</td><td class="n">10.6&#8211;12.1</td><td class="n">0</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">11</td><td>Too late</td><td class="n">16.1 / 16.9</td><td class="n">22 / 13</td><td class="n">8.3 / 4.9</td></tr>
-<tr><td>Plan</td><td class="n">43</td><td>Yes</td><td class="n">11.4 / 12.1</td><td class="n">28 / 16</td><td class="n">8.3 / 4.9</td></tr>
-<tr><td>Fast</td><td class="n">43</td><td>Yes</td><td class="n">8.9 / 9.6</td><td class="n">33 / 19</td><td class="n">8.3 / 4.9</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points by 15 s">11</td><td data-l="Auto RP">Too late</td><td class="n" data-l="Finish A / B (s)">16.1 / 16.9</td><td class="n" data-l="Average driving speed A / B (in/s)">22 / 13</td><td class="n" data-l="Distance A / B (ft)">8.3 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points by 15 s">43</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">11.4 / 12.1</td><td class="n" data-l="Average driving speed A / B (in/s)">28 / 16</td><td class="n" data-l="Distance A / B (ft)">8.3 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points by 15 s">43</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">8.9 / 9.6</td><td class="n" data-l="Average driving speed A / B (in/s)">33 / 19</td><td class="n" data-l="Distance A / B (ft)">8.3 / 4.9</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (57.0, 72.0) facing 0&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
 <p><strong>Test first:</strong> Can we place at the 9 in center goal 9 times out of 10?</p>
 </details>
 <details open id="auto-6"><summary>Auto 6. Center tower</summary><ul><li>Option 5 with one more pin and cup on the center.</li><li><b>The stack must fit what is on the goal.</b> Blue can reach this goal in auto too, and the robot follows a fixed routine. If blue got there first, our stack may not nest. This route needs the starting yellow pin to be on top.</li><li>It needs loading at about 1.6 s a piece.</li><li>The two robots pass about 5 in apart near the red roller.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 6. Robot A starts at loader LA and goes to C. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-d55b2759.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-12aa1c20.png"><img width="799" height="1122" alt="Field map for auto option 6. Robot A starts at loader LA and goes to C. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-12aa1c20.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
 <tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
@@ -222,27 +222,27 @@ th.n{white-space:normal}
 </tbody></table></div>
 <p class="note">Steps that end after 15 s do not count.</p>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">11</td><td>Too late</td><td class="n">22.1 / 16.9</td><td class="n">22 / 13</td><td class="n">8.3 / 4.9</td></tr>
-<tr><td>Plan</td><td class="n">11</td><td>Too late</td><td class="n">15.4 / 12.1</td><td class="n">28 / 16</td><td class="n">8.3 / 4.9</td></tr>
-<tr><td>Fast</td><td class="n">54</td><td>Yes</td><td class="n">11.9 / 9.6</td><td class="n">33 / 19</td><td class="n">8.3 / 4.9</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points by 15 s">11</td><td data-l="Auto RP">Too late</td><td class="n" data-l="Finish A / B (s)">22.1 / 16.9</td><td class="n" data-l="Average driving speed A / B (in/s)">22 / 13</td><td class="n" data-l="Distance A / B (ft)">8.3 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points by 15 s">11</td><td data-l="Auto RP">Too late</td><td class="n" data-l="Finish A / B (s)">15.4 / 12.1</td><td class="n" data-l="Average driving speed A / B (in/s)">28 / 16</td><td class="n" data-l="Distance A / B (ft)">8.3 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points by 15 s">54</td><td data-l="Auto RP">Yes</td><td class="n" data-l="Finish A / B (s)">11.9 / 9.6</td><td class="n" data-l="Average driving speed A / B (in/s)">33 / 19</td><td class="n" data-l="Distance A / B (ft)">8.3 / 4.9</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (57.0, 72.0) facing 0&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
 <p><strong>Test first:</strong> Is A&#x27;s loading under 1.6 s per piece? If not, stay with option 5.</p>
 </details>
 <h3>Driver control</h3>
 <p>Every score starts from the 28 points of auto option 2 and includes 42 for parking both robots. All six can earn the Endgame RP.</p>
-<div class="scroll"><table><thead><tr><th>Option</th><th class="n">If blue does nothing</th><th class="n">Hard to undo</th><th class="n">Parked A / B (s)</th><th class="n">Highest placement</th><th>Best for</th></tr></thead><tbody>
-<tr><td><a href="#driver-1">1. Home first</a></td><td class="n">112</td><td class="n">92</td><td class="n">44 / 48</td><td class="n">36 in</td><td>Slow robots, or heavy defense</td></tr>
-<tr><td><a href="#driver-2">2. Two neutral goals</a></td><td class="n">180</td><td class="n">84</td><td class="n">84 / 72</td><td class="n">38 in</td><td>Blue ignores the rollers</td></tr>
-<tr><td><a href="#driver-3">3. Center control</a></td><td class="n">186</td><td class="n">86</td><td class="n">72 / 66</td><td class="n">35 in</td><td>We are behind</td></tr>
-<tr class="pick"><td><a href="#driver-4">4. Late strike</a></td><td class="n">179</td><td class="n">113</td><td class="n">99 / 103</td><td class="n">29 in</td><td>Most matches</td></tr>
-<tr><td><a href="#driver-5">5. Score and deny</a></td><td class="n">171</td><td class="n">86</td><td class="n">72 / 71</td><td class="n">35 in</td><td>Blue is stacking on N2</td></tr>
-<tr><td><a href="#driver-6">6. One robot carries</a></td><td class="n">146</td><td class="n">83</td><td class="n">84 / 19</td><td class="n">36 in</td><td>A partner that can&#8217;t score</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Option</th><th class="n">If blue does nothing</th><th class="n">Hard to undo</th><th class="n">Parked A / B (s)</th><th class="n">Highest placement</th><th>Best for</th></tr></thead><tbody>
+<tr><td><a href="#driver-1">1. Home first</a></td><td class="n" data-l="If blue does nothing">112</td><td class="n" data-l="Hard to undo">92</td><td class="n" data-l="Parked A / B (s)">44 / 48</td><td class="n" data-l="Highest placement">36 in</td><td data-l="Best for">Slow robots, or heavy defense</td></tr>
+<tr><td><a href="#driver-2">2. Two neutral goals</a></td><td class="n" data-l="If blue does nothing">180</td><td class="n" data-l="Hard to undo">84</td><td class="n" data-l="Parked A / B (s)">84 / 72</td><td class="n" data-l="Highest placement">38 in</td><td data-l="Best for">Blue ignores the rollers</td></tr>
+<tr><td><a href="#driver-3">3. Center control</a></td><td class="n" data-l="If blue does nothing">186</td><td class="n" data-l="Hard to undo">86</td><td class="n" data-l="Parked A / B (s)">72 / 66</td><td class="n" data-l="Highest placement">35 in</td><td data-l="Best for">We are behind</td></tr>
+<tr class="pick"><td><a href="#driver-4">4. Late strike</a></td><td class="n" data-l="If blue does nothing">179</td><td class="n" data-l="Hard to undo">113</td><td class="n" data-l="Parked A / B (s)">99 / 103</td><td class="n" data-l="Highest placement">29 in</td><td data-l="Best for">Most matches</td></tr>
+<tr><td><a href="#driver-5">5. Score and deny</a></td><td class="n" data-l="If blue does nothing">171</td><td class="n" data-l="Hard to undo">86</td><td class="n" data-l="Parked A / B (s)">72 / 71</td><td class="n" data-l="Highest placement">35 in</td><td data-l="Best for">Blue is stacking on N2</td></tr>
+<tr><td><a href="#driver-6">6. One robot carries</a></td><td class="n" data-l="If blue does nothing">146</td><td class="n" data-l="Hard to undo">83</td><td class="n" data-l="Parked A / B (s)">84 / 19</td><td class="n" data-l="Highest placement">36 in</td><td data-l="Best for">A partner that can&#8217;t score</td></tr>
 </tbody></table></div>
 <p class="note">&#8220;If blue does nothing&#8221; and &#8220;Hard to undo&#8221; are points. Heights use 6.5 in per layer. At 4 in per layer they are 23, 26, 25, 19, 25 and 23 in, in the same order.</p>
 <details open id="driver-1"><summary>Driver 1. Home first</summary><ul><li>Fill R1 and R2 up to 6 pins each, then guard the red roller and park.</li><li>Both goals are full by about 45 s, so the rest of the time earns nothing.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 1. Robot A goes to R1, then R1, then its loader to park. Robot B goes to R2, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-2dd648b6.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-b954c615.png"><img width="799" height="1122" alt="Field map for driver option 1. Robot A goes to R1, then R1, then its loader to park. Robot B goes to R2, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-b954c615.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
 <tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
@@ -253,16 +253,16 @@ th.n{white-space:normal}
 <tr><td>B</td><td>Drive to loader LB and park</td><td class="n">45&#8211;48</td><td class="n">112 (+21)</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">112</td><td class="n">92</td><td>Yes</td><td class="n">55 / 61</td><td class="n">13 / 14</td><td class="n">12 / 15</td></tr>
-<tr><td>Plan</td><td class="n">112</td><td class="n">92</td><td>Yes</td><td class="n">44 / 48</td><td class="n">16 / 18</td><td class="n">12 / 15</td></tr>
-<tr><td>Fast</td><td class="n">112</td><td class="n">92</td><td>Yes</td><td class="n">38 / 41</td><td class="n">19 / 20</td><td class="n">12 / 15</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points">112</td><td class="n" data-l="Hard to undo">92</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">55 / 61</td><td class="n" data-l="Average driving speed A / B (in/s)">13 / 14</td><td class="n" data-l="Distance A / B (ft)">12 / 15</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points">112</td><td class="n" data-l="Hard to undo">92</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">44 / 48</td><td class="n" data-l="Average driving speed A / B (in/s)">16 / 18</td><td class="n" data-l="Distance A / B (ft)">12 / 15</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points">112</td><td class="n" data-l="Hard to undo">92</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">38 / 41</td><td class="n" data-l="Average driving speed A / B (in/s)">19 / 20</td><td class="n" data-l="Distance A / B (ft)">12 / 15</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A1,2 at R1 (14.1, 106.6). B1,2 at R2 (14.1, 37.4). Highest placement: 36 in. Loader pieces used after auto: 3 yellow/red pins, 4 other pins with a yellow half, 7 cups.</p>
 <p><strong>Test first:</strong> Can our lift place the 6th pin, about 36 in up?</p>
 </details>
 <details open id="driver-2"><summary>Driver 2. Two neutral goals</summary><ul><li>A finishes the R1 stack, then works N1. B works N2, then R2. Each turns its neutral roller.</li><li>If blue turns both neutral rollers, 51 of our points go to blue. Put red pins low and yellow pins on top.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 2. Robot A goes to R1, then N1, then N1, then N1, then its loader to park. Robot B goes to N2, then N2, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-8d4ec551.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-5307f11e.png"><img width="799" height="1122" alt="Field map for driver option 2. Robot A goes to R1, then N1, then N1, then N1, then its loader to park. Robot B goes to N2, then N2, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-5307f11e.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
 <tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
@@ -276,16 +276,16 @@ th.n{white-space:normal}
 <tr><td>A</td><td>Drive to loader LA and park</td><td class="n">80&#8211;84</td><td class="n">180 (+21)</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">180</td><td class="n">84</td><td>Yes</td><td class="n">112 / 95</td><td class="n">16 / 16</td><td class="n">33 / 27</td></tr>
-<tr><td>Plan</td><td class="n">180</td><td class="n">84</td><td>Yes</td><td class="n">84 / 72</td><td class="n">19 / 19</td><td class="n">33 / 27</td></tr>
-<tr><td>Fast</td><td class="n">180</td><td class="n">84</td><td>Yes</td><td class="n">70 / 60</td><td class="n">22 / 22</td><td class="n">33 / 27</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points">180</td><td class="n" data-l="Hard to undo">84</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">112 / 95</td><td class="n" data-l="Average driving speed A / B (in/s)">16 / 16</td><td class="n" data-l="Distance A / B (ft)">33 / 27</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points">180</td><td class="n" data-l="Hard to undo">84</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">84 / 72</td><td class="n" data-l="Average driving speed A / B (in/s)">19 / 19</td><td class="n" data-l="Distance A / B (ft)">33 / 27</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points">180</td><td class="n" data-l="Hard to undo">84</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">70 / 60</td><td class="n" data-l="Average driving speed A / B (in/s)">22 / 22</td><td class="n" data-l="Distance A / B (ft)">33 / 27</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A1 at R1 (14.1, 106.6); A2,3,4 at N1 (59.5, 128.0). B1,2 at N2 (59.5, 16.0); B3 at R2 (14.1, 37.4). Highest placement: 38 in. Loader pieces used after auto: 7 yellow/red pins, 8 other pins with a yellow half, 13 cups.</p>
 <p><strong>Test first:</strong> How long does it take us to turn a roller back?</p>
 </details>
 <details open id="driver-3"><summary>Driver 3. Center control</summary><ul><li>A finishes the R1 stack, then makes two trips to the center. B fills R2, then places a stack on N2.</li><li>Blue can take pieces off the center until 90 s.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 3. Robot A goes to R1, then C, then C, then its loader to park. Robot B goes to R2, then R2, then N2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-88c45ba8.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-d4e3e377.png"><img width="799" height="1122" alt="Field map for driver option 3. Robot A goes to R1, then C, then C, then its loader to park. Robot B goes to R2, then R2, then N2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-d4e3e377.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
 <tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
@@ -298,16 +298,16 @@ th.n{white-space:normal}
 <tr><td>A</td><td>Drive to loader LA and park</td><td class="n">67&#8211;72</td><td class="n">186 (+21)</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">186</td><td class="n">86</td><td>Yes</td><td class="n">96 / 87</td><td class="n">19 / 15</td><td class="n">35 / 24</td></tr>
-<tr><td>Plan</td><td class="n">186</td><td class="n">86</td><td>Yes</td><td class="n">72 / 66</td><td class="n">23 / 18</td><td class="n">35 / 24</td></tr>
-<tr><td>Fast</td><td class="n">186</td><td class="n">86</td><td>Yes</td><td class="n">60 / 56</td><td class="n">27 / 21</td><td class="n">35 / 24</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points">186</td><td class="n" data-l="Hard to undo">86</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">96 / 87</td><td class="n" data-l="Average driving speed A / B (in/s)">19 / 15</td><td class="n" data-l="Distance A / B (ft)">35 / 24</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points">186</td><td class="n" data-l="Hard to undo">86</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">72 / 66</td><td class="n" data-l="Average driving speed A / B (in/s)">23 / 18</td><td class="n" data-l="Distance A / B (ft)">35 / 24</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points">186</td><td class="n" data-l="Hard to undo">86</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">60 / 56</td><td class="n" data-l="Average driving speed A / B (in/s)">27 / 21</td><td class="n" data-l="Distance A / B (ft)">35 / 24</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A1 at R1 (14.1, 106.6); A2,3 at C (62.0, 84.0). B1,2 at R2 (14.1, 37.4); B3 at N2 (59.5, 16.0). Highest placement: 35 in. Loader pieces used after auto: 7 yellow/red pins, 6 other pins with a yellow half, 12 cups.</p>
 <p><strong>Test first:</strong> Can we place 3 pins on the center in one go without a wobble?</p>
 </details>
 <details open id="driver-4"><summary>Driver 4. Late strike (our pick)</summary><ul><li>Score early, then place two ready stacks just after 90 s.</li><li>Each robot gets one chance, so a dropped stack costs the whole trip.</li><li>Blue can still add pieces or turn a roller.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 4. Robot A goes to R1, then N1, then C, then its loader to park. Robot B goes to R2, then R2, then N2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-d7e9162c.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-adf0a4ea.png"><img width="799" height="1122" alt="Field map for driver option 4. Robot A goes to R1, then N1, then C, then its loader to park. Robot B goes to R2, then R2, then N2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-adf0a4ea.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
 <tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
@@ -320,16 +320,16 @@ th.n{white-space:normal}
 <tr><td>B</td><td>Drive to loader LB and park</td><td class="n">99&#8211;103</td><td class="n">179 (+21)</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">179</td><td class="n">113</td><td>Yes</td><td class="n">103 / 108</td><td class="n">17 / 15</td><td class="n">30 / 24</td></tr>
-<tr><td>Plan</td><td class="n">179</td><td class="n">113</td><td>Yes</td><td class="n">99 / 103</td><td class="n">21 / 18</td><td class="n">30 / 24</td></tr>
-<tr><td>Fast</td><td class="n">179</td><td class="n">113</td><td>Yes</td><td class="n">98 / 101</td><td class="n">24 / 21</td><td class="n">30 / 24</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points">179</td><td class="n" data-l="Hard to undo">113</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">103 / 108</td><td class="n" data-l="Average driving speed A / B (in/s)">17 / 15</td><td class="n" data-l="Distance A / B (ft)">30 / 24</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points">179</td><td class="n" data-l="Hard to undo">113</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">99 / 103</td><td class="n" data-l="Average driving speed A / B (in/s)">21 / 18</td><td class="n" data-l="Distance A / B (ft)">30 / 24</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points">179</td><td class="n" data-l="Hard to undo">113</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">98 / 101</td><td class="n" data-l="Average driving speed A / B (in/s)">24 / 21</td><td class="n" data-l="Distance A / B (ft)">30 / 24</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A1 at R1 (14.1, 106.6); A2 at N1 (59.5, 128.0); A3 at C (62.0, 84.0). B1,2 at R2 (14.1, 37.4); B3 at N2 (59.5, 16.0). Highest placement: 29 in. Loader pieces used after auto: 7 yellow/red pins, 6 other pins with a yellow half, 11 cups.</p>
 <p><strong>Test first:</strong> Who calls 90 s for us? The field may have no visible timer.</p>
 </details>
 <details open id="driver-5"><summary>Driver 5. Score and deny</summary><ul><li>A plays like option 3. B fills R2 and takes up to 4 blue pieces off N2, one at a time.</li><li>Each blue pinnacle taken off N2 costs blue up to 8 points. That is not in our score.</li><li>If N2 is empty, B should score instead. Stop removing before 90 s.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 5. Robot A goes to R1, then C, then C, then its loader to park. Robot B goes to R2, then N2 to take blue pieces off, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-d9c6d8e8.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-5a360cd6.png"><img width="799" height="1122" alt="Field map for driver option 5. Robot A goes to R1, then C, then C, then its loader to park. Robot B goes to R2, then N2 to take blue pieces off, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-5a360cd6.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
 <tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
@@ -342,16 +342,16 @@ th.n{white-space:normal}
 <tr><td>A</td><td>Drive to loader LA and park</td><td class="n">67&#8211;72</td><td class="n">171 (+21)</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">171</td><td class="n">86</td><td>Yes</td><td class="n">96 / 94</td><td class="n">19 / 17</td><td class="n">35 / 22</td></tr>
-<tr><td>Plan</td><td class="n">171</td><td class="n">86</td><td>Yes</td><td class="n">72 / 71</td><td class="n">23 / 20</td><td class="n">35 / 22</td></tr>
-<tr><td>Fast</td><td class="n">171</td><td class="n">86</td><td>Yes</td><td class="n">60 / 59</td><td class="n">27 / 24</td><td class="n">35 / 22</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points">171</td><td class="n" data-l="Hard to undo">86</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">96 / 94</td><td class="n" data-l="Average driving speed A / B (in/s)">19 / 17</td><td class="n" data-l="Distance A / B (ft)">35 / 22</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points">171</td><td class="n" data-l="Hard to undo">86</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">72 / 71</td><td class="n" data-l="Average driving speed A / B (in/s)">23 / 20</td><td class="n" data-l="Distance A / B (ft)">35 / 22</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points">171</td><td class="n" data-l="Hard to undo">86</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">60 / 59</td><td class="n" data-l="Average driving speed A / B (in/s)">27 / 24</td><td class="n" data-l="Distance A / B (ft)">35 / 22</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A1 at R1 (14.1, 106.6); A2,3 at C (62.0, 84.0). B1,3 at R2 (14.1, 37.4); B2 at N2 (59.5, 16.0). Highest placement: 35 in. Loader pieces used after auto: 5 yellow/red pins, 6 other pins with a yellow half, 11 cups.</p>
 <p><strong>Test first:</strong> Can we lift one piece off a stack without knocking the rest down?</p>
 </details>
 <details open id="driver-6"><summary>Driver 6. One robot carries</summary><ul><li>B drives to its loader and stays parked. A builds R1, then the center, then N1, then adds one more layer to R1.</li><li>Stop after any trip and park.</li></ul>
-<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 6. Robot A goes to R1, then C, then N1, then R1, then its loader to park. Robot B goes to its loader to park. Robots return to their own loader between trips." src="img/alliance-30b4e28e.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div class="plan2"><figure><a class="zoom" href="img/alliance-120ec3b1.png"><img width="799" height="1122" alt="Field map for driver option 6. Robot A goes to R1, then C, then N1, then R1, then its loader to park. Robot B goes to its loader to park. Robots return to their own loader between trips." src="img/alliance-120ec3b1.png"></a><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
 <div>
 <div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
 <tr><td>B</td><td>Drive to loader LB and park</td><td class="n">15&#8211;19</td><td class="n">49 (+21)</td></tr>
@@ -362,10 +362,10 @@ th.n{white-space:normal}
 <tr><td>A</td><td>Drive to loader LA and park</td><td class="n">81&#8211;84</td><td class="n">146 (+21)</td></tr>
 </tbody></table></div>
 </div></div>
-<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
-<tr><td>Careful</td><td class="n">146</td><td class="n">83</td><td>Yes</td><td class="n">111 / 20</td><td class="n">16 / 17</td><td class="n">35 / 5</td></tr>
-<tr><td>Plan</td><td class="n">146</td><td class="n">83</td><td>Yes</td><td class="n">84 / 19</td><td class="n">20 / 22</td><td class="n">35 / 5</td></tr>
-<tr><td>Fast</td><td class="n">146</td><td class="n">83</td><td>Yes</td><td class="n">70 / 18</td><td class="n">23 / 25</td><td class="n">35 / 5</td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n" data-l="Points">146</td><td class="n" data-l="Hard to undo">83</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">111 / 20</td><td class="n" data-l="Average driving speed A / B (in/s)">16 / 17</td><td class="n" data-l="Distance A / B (ft)">35 / 5</td></tr>
+<tr><td>Plan</td><td class="n" data-l="Points">146</td><td class="n" data-l="Hard to undo">83</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">84 / 19</td><td class="n" data-l="Average driving speed A / B (in/s)">20 / 22</td><td class="n" data-l="Distance A / B (ft)">35 / 5</td></tr>
+<tr><td>Fast</td><td class="n" data-l="Points">146</td><td class="n" data-l="Hard to undo">83</td><td data-l="Endgame RP">Yes</td><td class="n" data-l="Parked A / B (s)">70 / 18</td><td class="n" data-l="Average driving speed A / B (in/s)">23 / 25</td><td class="n" data-l="Distance A / B (ft)">35 / 5</td></tr>
 </tbody></table></div>
 <p class="note">Stops (x, y) in inches: A1,4 at R1 (14.1, 106.6); A2 at C (62.0, 84.0); A3 at N1 (59.5, 128.0). Highest placement: 36 in. Loader pieces used after auto: 7 yellow/red pins, 1 other pin with a yellow half, 7 cups.</p>
 <p><strong>Test first:</strong> What is our partner&#x27;s one reliable job? Ask before the match.</p>
@@ -393,23 +393,23 @@ th.n{white-space:normal}
   </section>
 <section id="practice"><h2>Practice tests</h2>
 <p>Our times are guesses. Run these and write in your own numbers.</p>
-<div class="scroll"><table><thead><tr><th>Test</th><th class="n">We assumed</th><th>Try 1</th><th>Try 2</th><th>Try 3</th></tr></thead><tbody>
-<tr><td>How much taller a stack gets when you add one cup and one pin</td><td class="n">6.5 in</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Take one piece at the loader and nest it</td><td class="n">2.0 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Take a pinnacle with an empty robot</td><td class="n">1.5 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Place on an empty red goal</td><td class="n">2.1 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Place at 29 in</td><td class="n">2.9 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Turn a roller one face</td><td class="n">1.5 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Turn the robot 90&#176;</td><td class="n">0.7 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Top speed</td><td class="n">50 in/s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Speed-up</td><td class="n">60 in/s&#178;</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Loader LA to R1, in place and facing the goal</td><td class="n">3.2 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Auto option 2, robot A</td><td class="n">11.3 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Auto option 2, robot B</td><td class="n">12.1 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>R1 round trip with 2 pins and 2 cups</td><td class="n">14.6 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Center goal back to the loader, parked</td><td class="n">4.9 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Take one piece off a neutral goal and drop it clear</td><td class="n">5.0 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
-<tr><td>Auto option 2: clean runs out of 20</td><td class="n">not known</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<div class="scroll"><table class="cards"><thead><tr><th>Test</th><th class="n">We assumed</th><th>Try 1</th><th>Try 2</th><th>Try 3</th></tr></thead><tbody>
+<tr><td>How much taller a stack gets when you add one cup and one pin</td><td class="n" data-l="We assumed">6.5 in</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Take one piece at the loader and nest it</td><td class="n" data-l="We assumed">2.0 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Take a pinnacle with an empty robot</td><td class="n" data-l="We assumed">1.5 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Place on an empty red goal</td><td class="n" data-l="We assumed">2.1 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Place at 29 in</td><td class="n" data-l="We assumed">2.9 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Turn a roller one face</td><td class="n" data-l="We assumed">1.5 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Turn the robot 90&#176;</td><td class="n" data-l="We assumed">0.7 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Top speed</td><td class="n" data-l="We assumed">50 in/s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Speed-up</td><td class="n" data-l="We assumed">60 in/s&#178;</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Loader LA to R1, in place and facing the goal</td><td class="n" data-l="We assumed">3.2 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Auto option 2, robot A</td><td class="n" data-l="We assumed">11.3 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Auto option 2, robot B</td><td class="n" data-l="We assumed">12.1 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>R1 round trip with 2 pins and 2 cups</td><td class="n" data-l="We assumed">14.6 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Center goal back to the loader, parked</td><td class="n" data-l="We assumed">4.9 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Take one piece off a neutral goal and drop it clear</td><td class="n" data-l="We assumed">5.0 s</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
+<tr><td>Auto option 2: clean runs out of 20</td><td class="n" data-l="We assumed">not known</td><td class="blank" data-l="Try 1"></td><td class="blank" data-l="Try 2"></td><td class="blank" data-l="Try 3"></td></tr>
 </tbody></table></div>
 <p>Measure the layer height first. It decides how tall the lift must be.</p>
   </section>

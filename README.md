@@ -2,14 +2,14 @@
 
 Unofficial study guide to the 2026-27 RECF Achieve game, Pinnacle, based on Game Manual v3.0 (2026-11-10).
 
-| Match | Rules and scoring | Plans |
+| Match | Rules and scoring | Strategy Planning |
 |---|---|---|
 | Alliance, two robots against two | `alliance.html` | `alliance-plans.html` |
 | Solo driving | `solo-driving.html` | `solo-driving-plans.html` |
 | Solo programming | `solo-programming.html` | `solo-programming-plans.html` |
 
 - **Rules and scoring:** point values with rule numbers, a score calculator, ways to lose points, robot rules and questions to ask.
-- **Plans:** a suggested plan with a field map, alternative plans, robot needs, a match checklist and practice tests.
+- **Strategy Planning:** a suggested plan with a field map, alternative plans, robot needs, a match checklist and practice tests.
 
 ## Before you rely on it
 

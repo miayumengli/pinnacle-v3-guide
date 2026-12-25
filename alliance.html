@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alliance matches | Pinnacle v3.0 guide</title>
+<meta name="description" content="Alliance matches in RECF Achieve Pinnacle: scoring rules, score calculator, a suggested plan and practice tests.">
+<link rel="stylesheet" href="style.css">
+<style>
+/* added for this page */
+.plan2{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:0 24px;align-items:start}
+.steps td:nth-child(2){min-width:150px}
+#options summary{font-size:17px}
+#options td a{color:inherit}
+#options details>ul{margin-top:8px}
+@media(max-width:760px){.plan2{grid-template-columns:minmax(0,1fr)}.steps th,.steps td{padding-left:5px;padding-right:5px}.steps td:nth-child(2){min-width:110px}.steps td:first-child{min-width:36px}}
+th.n{white-space:normal}
+.scroll td:first-child{min-width:64px}
+.calc h3{grid-column:1/-1;margin:8px 0 0}
+.calc .btns{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 24px}
+.box{border:1px solid var(--ink);padding:12px 16px;margin:16px 0}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.line{display:inline-block;border-bottom:1px solid var(--ink);min-width:110px}
+</style>
+</head>
+<body>
+<div class="site"><div><a href="index.html">Home</a><a href="alliance.html" aria-current="page">Alliance</a><a href="solo-driving.html">Solo driving</a><a href="solo-programming.html">Solo programming</a></div></div>
+
+<header>
+  <h1>Alliance matches</h1>
+  <p class="sub">RECF Achieve: Pinnacle, manual v3.0 (2026-11-10). Written 2026-12-24.</p>
+  <p>Two robots on each side play for 2 minutes: 15 seconds on their own, then 105 seconds with drivers. We suggest building safe stacks at home first, then placing two more stacks after 90 seconds, when nobody may take them off.</p>
+</header>
+<nav aria-label="Sections"><div>
+  <a href="#glance">At a glance</a><a href="#scoring">Scoring</a><a href="#calc">Calculator</a><a href="#lose">Ways to lose points</a><a href="#plan">Suggested plan</a><a href="#options">Other options</a><a href="#robot">Robot needs</a><a href="#checklist">Match checklist</a><a href="#practice">Practice tests</a><a href="#open">Not settled</a>
+</div></nav>
+<main>
+  <section id="glance"><h2>At a glance</h2>
+<dl class="facts">
+<div><dt>Match length</dt><dd>120 s</dd></div>
+<div><dt>Auto, then driver</dt><dd>15 s + 105 s</dd></div>
+<div><dt>Robots</dt><dd>2 against 2</dd></div>
+<div><dt>Most ranking points</dt><dd>4 a match</dd></div>
+<div><dt>Parking</dt><dd>21 each robot</dd></div>
+<div><dt>No removing after</dt><dd>90 s</dd></div>
+<div><dt>Our plan, if all goes well</dt><dd>179 points</dd></div>
+<div><dt>Of that, hard for blue to undo</dt><dd>113 points</dd></div>
+</dl>
+<p class="note" style="margin-top:12px">Everything here is written for the red alliance. If you are blue, turn the maps halfway around and swap the two alliance names. All clock times count up from the start of the match.</p>
+<h3>New in v3.0</h3>
+<ul><li>No alliance point value changed.</li><li>There is no field control since 2026-11-17. The team starts and stops its own robot (5.3.9).</li><li>Playing outside the timer is a foul. If it changes the score, it is an immediate red card (5.2.6).</li><li>In auto, you may press a button to start or stop the robot. You may not hold the controller (5.3.1).</li><li>Finals at Worlds-qualifying events can run up to five matches, to allow for ties (7.4.6).</li></ul>
+  </section>
+  <section id="scoring"><h2>Scoring rules</h2>
+<p>Each pin has two halves, called halfpins. Only halfpins you can see count. A pin must sit in a goal or in a scored cup. A cup must sit on a scored pin (5.1.1).</p>
+<div class="scroll"><table><thead><tr><th>What</th><th>Where</th><th class="n">Points</th><th>Rule</th></tr></thead><tbody>
+<tr><td>Halfpin in your color</td><td>Your alliance goals</td><td class="n">5</td><td>5.1.2.1</td></tr>
+<tr><td>Cup</td><td>Your alliance goals</td><td class="n">1</td><td>5.1.2.2</td></tr>
+<tr><td>Yellow halfpin</td><td>Any alliance goal. It counts for the alliance shown on that zone&#8217;s roller.</td><td class="n">5</td><td>5.1.2.3</td></tr>
+<tr><td>Halfpin in your color</td><td>Neutral goals</td><td class="n">7</td><td>5.1.3.1</td></tr>
+<tr><td>Cup</td><td>Neutral goals, if that zone&#8217;s roller shows your color</td><td class="n">1</td><td>5.1.3.2</td></tr>
+<tr><td>Yellow halfpin</td><td>Neutral goals, if that zone&#8217;s roller shows your color</td><td class="n">7</td><td>5.1.3.3</td></tr>
+<tr><td>Halfpin in your color</td><td>Center goal</td><td class="n">10</td><td>5.1.4.1</td></tr>
+<tr><td>Cup</td><td>Center goal, if you have more visible halfpins in your color</td><td class="n">1</td><td>5.1.4.2</td></tr>
+<tr><td>Yellow halfpin</td><td>Center goal, if you have more visible halfpins in your color</td><td class="n">10</td><td>5.1.4.3</td></tr>
+<tr><td>Parked robot</td><td>Touching one of your loaders at the end, one robot per loader</td><td class="n">21</td><td>5.1.5</td></tr>
+</tbody></table></div>
+<ul><li>A roller showing yellow means nobody scores that zone&#8217;s yellow halfpins. On a neutral goal, nobody scores the cups either.</li><li>A tie on the center goal means nobody scores its yellow halfpins or cups.</li><li>Your halfpins score nothing on the other alliance&#8217;s goals.</li><li>Auto has no bonus points. What you score in auto counts only if it is still there at the end.</li></ul>
+<h3>Ranking points</h3>
+<p>Ranking points decide the standings, so they matter as much as the score.</p>
+<div class="scroll"><table><thead><tr><th>What</th><th>How to earn it</th><th class="n">Ranking points</th><th>Rule</th></tr></thead><tbody>
+<tr><td>Win</td><td>Finish with the higher score</td><td class="n">2</td><td>5.5.3</td></tr>
+<tr><td>Tie</td><td>Finish with the same score</td><td class="n">1</td><td>5.5.3</td></tr>
+<tr><td>Auto RP</td><td>When auto ends: at least 3 cups and 4 halfpins scored, spread over at least 2 goals, and your zone&#8217;s roller shows your color. Breaking any rule in auto loses it (5.3.3).</td><td class="n">1</td><td>5.5.1</td></tr>
+<tr><td>Endgame RP</td><td>When the match ends: one stack with at least 5 visible halfpins in your color, at least one roller in your color, and at least one robot touching your loader. Yellow halfpins do not count toward the 5 (Q&amp;A #89).</td><td class="n">1</td><td>5.5.2</td></tr>
+</tbody></table></div>
+  </section>
+  <section id="calc"><h2>Score calculator</h2>
+<p>Enter what is on the field for one alliance. Count only visible halfpins. To score the other side, enter it again from their point of view.</p>
+<form class="calc" id="cf">
+<h3>Our two alliance goals, added together</h3>
+<label for="oh">Halfpins in our color<input id="oh" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="oy">Yellow halfpins<input id="oy" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="oc">Cups<input id="oc" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="or">Our zone roller shows<select id="or"><option value="0">Not our color</option><option value="1">Our color</option></select></label>
+<h3>Their two alliance goals</h3>
+<label for="ty">Yellow halfpins<input id="ty" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="tr">Their zone roller shows<select id="tr"><option value="0">Not our color</option><option value="1">Our color</option></select></label>
+<h3>Neutral goal 1</h3>
+<label for="n1h">Halfpins in our color<input id="n1h" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="n1y">Yellow halfpins<input id="n1y" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="n1c">Cups<input id="n1c" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="n1r">Neutral 1 roller shows<select id="n1r"><option value="0">Not our color</option><option value="1">Our color</option></select></label>
+<h3>Neutral goal 2</h3>
+<label for="n2h">Halfpins in our color<input id="n2h" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="n2y">Yellow halfpins<input id="n2y" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="n2c">Cups<input id="n2c" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="n2r">Neutral 2 roller shows<select id="n2r"><option value="0">Not our color</option><option value="1">Our color</option></select></label>
+<h3>Center goal</h3>
+<label for="ch">Halfpins in our color<input id="ch" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="cb">Halfpins in their color<input id="cb" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="cy">Yellow halfpins (one starts here)<input id="cy" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="cc">Cups<input id="cc" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<h3>Parking and ranking points</h3>
+<label for="pk">Robots parked<select id="pk"><option value="0">0</option><option value="1">1</option><option value="2">2</option></select></label>
+<label for="st">Our-color halfpins in our best single stack<input id="st" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label>
+<label for="ar">Auto RP earned?<select id="ar"><option value="0">No</option><option value="1">Yes</option></select></label>
+<label for="rs">Match result<select id="rs"><option value="0">Loss</option><option value="1">Tie</option><option value="2">Win</option></select></label>
+<div class="btns"><button type="button" id="bp">Fill in our plan</button><button type="button" id="bc">Clear</button></div>
+<div aria-live="polite"><span class="note">Match score</span><output id="total">0</output></div>
+<div><span class="note">Ranking points</span><output id="rp">0</output></div>
+<div><span class="note">Endgame RP</span><output id="erp">No</output></div>
+</form>
+<p class="note" id="parts" style="margin-top:12px"></p>
+<p class="note">A red card changes the result: the team that gets it scores zero and earns no ranking points for that match (1.6.3, Q&amp;A #80). The other alliance gets 2 match ranking points whatever the score, unless it got a red card too. The calculator does not include cards.</p>
+  </section>
+  <section id="lose"><h2>Ways to lose points</h2>
+<p>Most first fouls are a warning. Breaking the same rule again at the event brings a yellow card, then a red card (1.6). The rows marked red card skip those steps. So does any foul that affects who wins the match (1.6.3).</p>
+<div class="scroll"><table><thead><tr><th>What happens</th><th>Result</th><th>Rule</th></tr></thead><tbody>
+<tr><td>Moving before the timer starts, or playing on after auto or after zero</td><td>Foul. After auto, it also loses the Auto RP. If it changes either score: immediate red card. Coasting to a stop is fine.</td><td>5.2.6</td></tr>
+<tr><td>Holding a controller during auto</td><td>Rule break, so no Auto RP</td><td>5.3.1, 5.3.3</td></tr>
+<tr><td>Touching the blue zone during auto</td><td>Rule break, so no Auto RP</td><td>5.3.1, 5.3.3</td></tr>
+<tr><td>Adding, removing or blocking on a blue alliance goal at any time</td><td>Red card. A light touch that changes nothing is not a foul (Q&amp;A #30).</td><td>5.3.5</td></tr>
+<tr><td>Removing anything from a neutral or center goal after 90 s</td><td>Red card</td><td>5.3.4</td></tr>
+<tr><td>Removing more than one pin, cup or pinnacle at a time before 90 s, or ramming a stack down</td><td>Red card. Take one from the top each time.</td><td>5.3.4, Q&amp;A #88</td></tr>
+<tr><td>Knocking down a blue goal&#8217;s stack while taking pieces off a neutral goal</td><td>Red card</td><td>5.3.7</td></tr>
+<tr><td>Carrying two stacks. A pinnacle (one pin and one cup) already counts as a stack.</td><td>Stop playing and drop the extra piece to avoid a foul. The limit is one loose pin, one loose cup and one stack.</td><td>3.3.2, Q&amp;A #4</td></tr>
+<tr><td>Keeping a blue robot from moving for more than a 4-second count</td><td>Foul, and it can be a red card</td><td>5.3.6</td></tr>
+<tr><td>Touching a loaded piece before the student lets go</td><td>Rule break</td><td>3.3.4</td></tr>
+<tr><td>Loading before auto starts, or between auto and driver control</td><td>Rule break</td><td>3.3.4, 5.2.3</td></tr>
+<tr><td>Taking a cup or pin off the field</td><td>Foul, or a red card if it is on purpose</td><td>3.3.3</td></tr>
+<tr><td>Robot not at the field on time</td><td>That team scores nothing for the match. Its partner still can.</td><td>5.4.1</td></tr>
+<tr><td>Three red cards at one event</td><td>Out of alliance selection and the elimination bracket</td><td>1.6.4</td></tr>
+</tbody></table></div>
+<h3>Points you can lose without a foul</h3>
+<ul><li>Blue turns a roller. Our yellow halfpins there then score for blue. On a neutral goal the cups do too.</li><li>Blue takes pieces off the top of a neutral or center stack before 90 s.</li><li>Blue puts a cup, opaque half down, on our top pin. That hides the halfpin, and it is legal at any time on neutral and center goals.</li><li>Blue ties us on the center goal. We keep our own halfpins but lose the yellow ones and the cups.</li></ul>
+  </section>
+  <section id="plan"><h2>Suggested plan</h2>
+<p>This is auto option 2 followed by driver option 4. It earns both extra ranking points if it works. It gives up a few points against the highest-scoring option (186), but far more of the score is hard for blue to undo: 113 points, against 86.</p>
+<div class="box"><p><b>What we assumed</b></p>
+<ul><li>The robot is 16 x 16 in.</li><li>Each layer of a stack (one cup and one pin) adds 6.5 in. Another guess is 4 in. We have not measured it yet. At 4 in the plan takes about the same time, and the highest placement drops from 29 in to 19 in.</li><li>Times are estimates: 50 in/s top speed, 2 s to take and nest one piece, about 2 to 3 s to place. No robot has run this plan.</li><li>Blue does nothing. We assume N1 and N2 are empty, and the yellow pin is still on the center goal.</li><li>&#8220;Hard to undo&#8221; counts red halfpins and cups on our red goals, both robots parked, and the red halfpins placed after 90 s, minus the top one on each goal.</li></ul>
+</div>
+<div class="maps">
+<figure><img alt="Field map for auto. Robot A drives from the upper loader LA to red goal R1. Robot B drives from the lower loader LB to red goal R2, then to the red roller on the left wall." src="img/alliance-12f86589.png"><figcaption>Auto, 0 to 15 s. Solid line: robot A. Dashed line: robot B. A thick bar marks the robot&#8217;s front.</figcaption></figure>
+<figure><img alt="Field map for driver control. Robot A goes to red goal R1, neutral goal N1 and its roller, then the center goal C. Robot B goes to red goal R2 twice, then neutral goal N2 and its roller. Both go back to their own loader between trips." src="img/alliance-d7e9162c.png"><figcaption>Driver control, 15 to 120 s. The number after A or B is the trip. Black dots are goals, wall bars are rollers. Drive around loose floor pieces.</figcaption></figure>
+</div>
+<div class="scroll"><table><thead><tr><th>Step</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td>Auto 1</td><td>A: at the loader, take a pinnacle, a cup and a pin. Nest each one under the preload. B: take one pinnacle and nest it.</td><td class="n">0&#8211;6</td><td class="n">0</td></tr>
+<tr><td>Auto 2</td><td>B: place 2 red pins and 1 cup on R2.</td><td class="n">5&#8211;7</td><td class="n">11</td></tr>
+<tr><td>Auto 3</td><td>A: place 3 red pins and 2 cups on R1.</td><td class="n">9&#8211;11</td><td class="n">28</td></tr>
+<tr><td>Auto 4</td><td>B: turn the red roller to red. Both robots stop. <b>Auto RP done.</b></td><td class="n">11&#8211;12</td><td class="n">28</td></tr>
+<tr><td>Stop</td><td>Nothing moves until the timer restarts.</td><td class="n">15</td><td class="n">28</td></tr>
+<tr><td>A1</td><td>A: add 2 red pins and 2 cups to R1. It now has 5 red halfpins for the <b>Endgame RP</b>.</td><td class="n">15&#8211;30</td><td class="n">40</td></tr>
+<tr><td>B1</td><td>B: add 2 yellow pins and 2 cups to R2.</td><td class="n">15&#8211;30</td><td class="n">52</td></tr>
+<tr><td>B2</td><td>B: add 2 more yellow pins and 2 cups to R2.</td><td class="n">30&#8211;45</td><td class="n">64</td></tr>
+<tr><td>A2</td><td>A: place 2 yellow pins and 1 cup on N1, then turn neutral roller 1 to red.</td><td class="n">30&#8211;47</td><td class="n">79</td></tr>
+<tr><td>Load</td><td>A: load 3 red pins and 3 cups for the center. B: load 2 red pins and 1 cup for N2. Wait beside the goal. Do not block anyone.</td><td class="n">45&#8211;90</td><td class="n">79</td></tr>
+<tr class="pick"><td>90 s call</td><td>Wait for the call. Nothing may be removed after this.</td><td class="n">90</td><td class="n">79</td></tr>
+<tr><td>A3</td><td>A: place the stack on the center goal.</td><td class="n">91&#8211;94</td><td class="n">122</td></tr>
+<tr><td>B3</td><td>B: place the stack on N2, then turn neutral roller 2 to red.</td><td class="n">91&#8211;99</td><td class="n">137</td></tr>
+<tr><td>Park</td><td>A drives to loader LA. B drives to loader LB. One robot at each.</td><td class="n">94&#8211;103</td><td class="n">179</td></tr>
+<tr><td>End</td><td>Everything stops at zero.</td><td class="n">120</td><td class="n">179</td></tr>
+</tbody></table></div>
+<p class="note">&#8220;Points so far&#8221; counts a trip when it is finished. &#8220;Red pin&#8221; means the red half is up. &#8220;Yellow pin&#8221; means a yellow half is up. If each step is 1.5 times slower and the robot drives at 40 in/s, the driver trips still finish by 108 s, but auto does not finish in time.</p>
+<div class="box"><p><b>The stack must fit what is on the goal.</b> Look at the goal before you load.</p>
+<ul><li>A pin is on top: our stack needs a cup at the bottom.</li><li>A cup is on top, or the goal is empty: our stack needs a pin at the bottom.</li></ul>
+</div>
+<h3>If it goes wrong</h3>
+<ul><li><b>Lift can&#8217;t reach the center, or blue blocks us hard:</b> switch to driver option 1. Fill the red goals, guard the red roller and park.</li><li><b>We are behind, or blue is ignoring the center:</b> switch to driver option 3. Go to the center now instead of waiting for 90 s.</li><li><b>Our partner can&#8217;t score or stops working:</b> switch to driver option 6. They park and we do the rest.</li><li><b>Auto misses:</b> change nothing. Still build the R1 stack first.</li><li><b>The R1 stack falls:</b> rebuild 5 red halfpins there before anything else.</li><li><b>Blue turns the red roller:</b> turn it back. We have 4 yellow halfpins on R2.</li><li><b>Blue already has 3 halfpins on the center:</b> our 3 only tie, so that trip is worth 30 points, not 43.</li><li><b>It is 110 s:</b> stop scoring and park.</li></ul>
+  </section>
+  <section id="options"><h2>Other options</h2>
+<p>All twelve plans are here, each with its map and steps. Tap a name in a table to jump to it. The shaded rows are our picks. &#8220;Finish&#8221; and &#8220;parked&#8221; are clock times for robot A, then robot B, at our planned speed.</p>
+<p><button type="button" id="tog">Close all plans</button></p>
+<div class="box"><p><b>How to read the plans</b></p>
+<ul><li>R1 and R2 are our red goals. N1 and N2 are the neutral goals. C is the center goal. LA and LB are our loaders.</li><li>Stops are measured in inches: x from the red wall, y from the audience wall. Facing 0&#176; points at the blue wall, and 90&#176; points at the head referee&#8217;s side.</li><li>Careful is 40 in/s with every action 1.5 times slower. Plan is 50 in/s. Fast is 61 in/s with every action 25% quicker.</li><li>One driver trip means: go back to the loader, load, drive to the goal and place. In driver plans, a red pin has its red half up and a yellow pin has a yellow half up.</li><li>Step times and maps use the Plan speed. They are estimates.</li>
+<li>Every driver plan assumes auto plan 2 worked and left 28 points. At the Careful speed auto plan 2 runs out of time, so a Careful team would really finish lower than the driver tables show.</li>
+<li>Auto plans 1, 2 and 3 use the same route. So do 5 and 6. Only the loading changes.</li>
+<li>Most routes brush loose floor pins, mainly the pairs between each loader and its red goal. A bump can turn the robot, so test with the pins in place.</li></ul></div>
+<h3>Auto</h3>
+<div class="scroll"><table><thead><tr><th>Option</th><th class="n">Points</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th>Best for</th></tr></thead><tbody>
+<tr><td><a href="#auto-1">1. Starter</a></td><td class="n">10</td><td>No</td><td class="n">5.3 / 10.1</td><td>A first program and a backup</td></tr>
+<tr class="pick"><td><a href="#auto-2">2. Safe RP</a></td><td class="n">28</td><td>Yes</td><td class="n">11.3 / 12.1</td><td>Most matches</td></tr>
+<tr><td><a href="#auto-3">3. One stacker</a></td><td class="n">23</td><td>Yes</td><td class="n">13.3 / 10.1</td><td>A partner that can&#8217;t stack</td></tr>
+<tr><td><a href="#auto-4">4. Neutral goal and two rollers</a></td><td class="n">27</td><td>Very tight</td><td class="n">12.4 / 14.1</td><td>Blue leaves the neutral goals alone</td></tr>
+<tr><td><a href="#auto-5">5. Center first</a></td><td class="n">43</td><td>Yes</td><td class="n">11.4 / 12.1</td><td>A lift that reaches the center goal</td></tr>
+<tr><td><a href="#auto-6">6. Center tower</a></td><td class="n">54</td><td>Only if faster</td><td class="n">15.4 / 12.1</td><td>A stretch goal</td></tr>
+</tbody></table></div>
+<p class="note">Our cut-off is 14 s, which leaves 1 s spare. Option 6 runs past 15 s at our planned speed, so it would score 11.</p>
+<details open id="auto-1"><summary>Auto 1. Starter</summary><ul><li>Each robot places its preload on its own red goal. B turns the red roller.</li><li>No cups, so no Auto RP. Get this working first.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 1. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-12f86589.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
+<tr><td>A</td><td>Drive 29 in and face the next target</td><td class="n">0.0&#8211;3.2</td><td class="n"></td></tr>
+<tr><td>A1</td><td>Place 1 pin on R1</td><td class="n">3.2&#8211;5.3</td><td class="n">+5</td></tr>
+<tr><td>B</td><td>Drive 29 in and face the next target</td><td class="n">0.0&#8211;3.2</td><td class="n"></td></tr>
+<tr><td>B1</td><td>Place 1 pin on R2</td><td class="n">3.2&#8211;5.3</td><td class="n">+5</td></tr>
+<tr><td>B</td><td>Drive 30 in and face the next target</td><td class="n">5.3&#8211;8.6</td><td class="n"></td></tr>
+<tr><td>B2</td><td>Turn red roller to red</td><td class="n">8.6&#8211;10.1</td><td class="n">0</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">10</td><td>No</td><td class="n">7.3 / 13.9</td><td class="n">13 / 13</td><td class="n">2.5 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n">10</td><td>No</td><td class="n">5.3 / 10.1</td><td class="n">16 / 16</td><td class="n">2.5 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n">10</td><td>No</td><td class="n">4.3 / 8.1</td><td class="n">19 / 19</td><td class="n">2.5 / 4.9</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (14.1, 106.6) facing 313&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
+<p><strong>Test first:</strong> Does this work 20 times out of 20 before we add anything?</p>
+</details>
+<details open id="auto-2"><summary>Auto 2. Safe RP (our pick)</summary><ul><li>Each robot builds a stack at its loader and places it once. Blue may not touch our red goals.</li><li>It has one spare halfpin but no spare cup, so a dropped cup loses the RP.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 2. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-12f86589.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
+<tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take cup, nest under stack</td><td class="n">2.0&#8211;4.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take pin, nest under stack</td><td class="n">4.0&#8211;6.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Drive 29 in and face the next target</td><td class="n">6.0&#8211;9.2</td><td class="n"></td></tr>
+<tr><td>A1</td><td>Place 3 pins + 2 cups on R1</td><td class="n">9.2&#8211;11.3</td><td class="n">+17</td></tr>
+<tr><td>B</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>B</td><td>Drive 29 in and face the next target</td><td class="n">2.0&#8211;5.2</td><td class="n"></td></tr>
+<tr><td>B1</td><td>Place 2 pins + 1 cup on R2</td><td class="n">5.2&#8211;7.3</td><td class="n">+11</td></tr>
+<tr><td>B</td><td>Drive 30 in and face the next target</td><td class="n">7.3&#8211;10.6</td><td class="n"></td></tr>
+<tr><td>B2</td><td>Turn red roller to red</td><td class="n">10.6&#8211;12.1</td><td class="n">0</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">11</td><td>Too late</td><td class="n">16.3 / 16.9</td><td class="n">13 / 13</td><td class="n">2.5 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n">28</td><td>Yes</td><td class="n">11.3 / 12.1</td><td class="n">16 / 16</td><td class="n">2.5 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n">28</td><td>Yes</td><td class="n">8.8 / 9.6</td><td class="n">19 / 19</td><td class="n">2.5 / 4.9</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (14.1, 106.6) facing 313&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
+<p><strong>Test first:</strong> How fast can we nest one piece at the loader, 20 tries in a row?</p>
+</details>
+<details open id="auto-3"><summary>Auto 3. One stacker</summary><ul><li>A builds 3 pins and 3 cups for R1. B places its preload and turns the red roller.</li><li>The last cup goes on top of the stack, which needs a different motion.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 3. Robot A starts at loader LA and goes to R1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-12f86589.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
+<tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take cup, nest under stack</td><td class="n">2.0&#8211;4.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take pin, nest under stack</td><td class="n">4.0&#8211;6.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take cup, nest on top</td><td class="n">6.0&#8211;8.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Drive 29 in and face the next target</td><td class="n">8.0&#8211;11.2</td><td class="n"></td></tr>
+<tr><td>A1</td><td>Place 3 pins + 3 cups on R1</td><td class="n">11.2&#8211;13.3</td><td class="n">+18</td></tr>
+<tr><td>B</td><td>Drive 29 in and face the next target</td><td class="n">0.0&#8211;3.2</td><td class="n"></td></tr>
+<tr><td>B1</td><td>Place 1 pin on R2</td><td class="n">3.2&#8211;5.3</td><td class="n">+5</td></tr>
+<tr><td>B</td><td>Drive 30 in and face the next target</td><td class="n">5.3&#8211;8.6</td><td class="n"></td></tr>
+<tr><td>B2</td><td>Turn red roller to red</td><td class="n">8.6&#8211;10.1</td><td class="n">0</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">5</td><td>Too late</td><td class="n">19.3 / 13.9</td><td class="n">13 / 13</td><td class="n">2.5 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n">23</td><td>Yes</td><td class="n">13.3 / 10.1</td><td class="n">16 / 16</td><td class="n">2.5 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n">23</td><td>Yes</td><td class="n">10.3 / 8.1</td><td class="n">19 / 19</td><td class="n">2.5 / 4.9</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (14.1, 106.6) facing 313&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
+<p><strong>Test first:</strong> Can our lift carry a 3-pin stack 30 in without tipping?</p>
+</details>
+<details open id="auto-4"><summary>Auto 4. Neutral goal and two rollers</summary><ul><li>A places 2 pins and 1 cup on N1 and turns that roller. B places 2 pins and 2 cups on R2 and turns the red roller.</li><li><b>The stack must fit what is on the goal.</b> Blue can reach this goal in auto too, and the robot follows a fixed routine. If blue got there first, our stack may not nest. This route needs N1 to be empty.</li><li>B finishes at 14.1 s, past our cut-off.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 4. Robot A starts at loader LA and goes to N1, then neutral roller 1. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-88ae9728.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
+<tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Drive 49 in and face the next target</td><td class="n">2.0&#8211;5.7</td><td class="n"></td></tr>
+<tr><td>A1</td><td>Place 2 pins + 1 cup on N1</td><td class="n">5.7&#8211;7.8</td><td class="n">+14</td></tr>
+<tr><td>A</td><td>Drive 8 in and face the next target</td><td class="n">7.8&#8211;10.9</td><td class="n"></td></tr>
+<tr><td>A2</td><td>Turn neutral roller 1 to red</td><td class="n">10.9&#8211;12.4</td><td class="n">+1</td></tr>
+<tr><td>B</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>B</td><td>Take cup, nest on top</td><td class="n">2.0&#8211;4.0</td><td class="n"></td></tr>
+<tr><td>B</td><td>Drive 29 in and face the next target</td><td class="n">4.0&#8211;7.2</td><td class="n"></td></tr>
+<tr><td>B1</td><td>Place 2 pins + 2 cups on R2</td><td class="n">7.2&#8211;9.3</td><td class="n">+12</td></tr>
+<tr><td>B</td><td>Drive 30 in and face the next target</td><td class="n">9.3&#8211;12.6</td><td class="n"></td></tr>
+<tr><td>B2</td><td>Turn red roller to red</td><td class="n">12.6&#8211;14.1</td><td class="n">0</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">26</td><td>Too late</td><td class="n">17.4 / 19.9</td><td class="n">14 / 13</td><td class="n">4.8 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n">27</td><td>Very tight</td><td class="n">12.4 / 14.1</td><td class="n">17 / 16</td><td class="n">4.8 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n">27</td><td>Yes</td><td class="n">9.8 / 11.1</td><td class="n">20 / 19</td><td class="n">4.8 / 4.9</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A0 (11.5, 135.2) facing 180&#176;; A1 (59.5, 128.0) facing 327&#176;; A2 (62.0, 135.9) facing 90&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
+<p><strong>Test first:</strong> What do most opponents do at the neutral rollers in auto?</p>
+</details>
+<details open id="auto-5"><summary>Auto 5. Center first</summary><ul><li>A places 2 pins and 2 cups on the center goal. B does the same job as in option 2.</li><li><b>The stack must fit what is on the goal.</b> Blue can reach this goal in auto too, and the robot follows a fixed routine. If blue got there first, our stack may not nest. This route needs the starting yellow pin to be on top.</li><li>If blue ties us there, we lose the yellow and cup points.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 5. Robot A starts at loader LA and goes to C. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-d55b2759.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
+<tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take cup, nest under stack</td><td class="n">2.0&#8211;4.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Drive 100 in and face the next target</td><td class="n">4.0&#8211;8.9</td><td class="n"></td></tr>
+<tr><td>A1</td><td>Place 2 pins + 2 cups on C</td><td class="n">8.9&#8211;11.4</td><td class="n">+32</td></tr>
+<tr><td>B</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>B</td><td>Drive 29 in and face the next target</td><td class="n">2.0&#8211;5.2</td><td class="n"></td></tr>
+<tr><td>B1</td><td>Place 2 pins + 1 cup on R2</td><td class="n">5.2&#8211;7.3</td><td class="n">+11</td></tr>
+<tr><td>B</td><td>Drive 30 in and face the next target</td><td class="n">7.3&#8211;10.6</td><td class="n"></td></tr>
+<tr><td>B2</td><td>Turn red roller to red</td><td class="n">10.6&#8211;12.1</td><td class="n">0</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">11</td><td>Too late</td><td class="n">16.1 / 16.9</td><td class="n">22 / 13</td><td class="n">8.3 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n">43</td><td>Yes</td><td class="n">11.4 / 12.1</td><td class="n">28 / 16</td><td class="n">8.3 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n">43</td><td>Yes</td><td class="n">8.9 / 9.6</td><td class="n">33 / 19</td><td class="n">8.3 / 4.9</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (57.0, 72.0) facing 0&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
+<p><strong>Test first:</strong> Can we place at the 9 in center goal 9 times out of 10?</p>
+</details>
+<details open id="auto-6"><summary>Auto 6. Center tower</summary><ul><li>Option 5 with one more pin and cup on the center.</li><li><b>The stack must fit what is on the goal.</b> Blue can reach this goal in auto too, and the robot follows a fixed routine. If blue got there first, our stack may not nest. This route needs the starting yellow pin to be on top.</li><li>It needs loading at about 1.6 s a piece.</li><li>The two robots pass about 5 in apart near the red roller.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for auto option 6. Robot A starts at loader LA and goes to C. Robot B starts at loader LB and goes to R2, then the red roller." src="img/alliance-d55b2759.png"><figcaption>Solid line: robot A. Dashed line: robot B. The thick bar is the robot&#8217;s front.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Stop</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points</th></tr></thead><tbody>
+<tr><td>A</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take cup, nest under stack</td><td class="n">2.0&#8211;4.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take pin, nest under stack</td><td class="n">4.0&#8211;6.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Take cup, nest under stack</td><td class="n">6.0&#8211;8.0</td><td class="n"></td></tr>
+<tr><td>A</td><td>Drive 100 in and face the next target</td><td class="n">8.0&#8211;12.9</td><td class="n"></td></tr>
+<tr><td>A1</td><td>Place 3 pins + 3 cups on C</td><td class="n">12.9&#8211;15.4</td><td class="n">+43</td></tr>
+<tr><td>B</td><td>Take pinnacle, nest under preload</td><td class="n">0.0&#8211;2.0</td><td class="n"></td></tr>
+<tr><td>B</td><td>Drive 29 in and face the next target</td><td class="n">2.0&#8211;5.2</td><td class="n"></td></tr>
+<tr><td>B1</td><td>Place 2 pins + 1 cup on R2</td><td class="n">5.2&#8211;7.3</td><td class="n">+11</td></tr>
+<tr><td>B</td><td>Drive 30 in and face the next target</td><td class="n">7.3&#8211;10.6</td><td class="n"></td></tr>
+<tr><td>B2</td><td>Turn red roller to red</td><td class="n">10.6&#8211;12.1</td><td class="n">0</td></tr>
+</tbody></table></div>
+<p class="note">Steps that end after 15 s do not count.</p>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points by 15 s</th><th>Auto RP</th><th class="n">Finish A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">11</td><td>Too late</td><td class="n">22.1 / 16.9</td><td class="n">22 / 13</td><td class="n">8.3 / 4.9</td></tr>
+<tr><td>Plan</td><td class="n">11</td><td>Too late</td><td class="n">15.4 / 12.1</td><td class="n">28 / 16</td><td class="n">8.3 / 4.9</td></tr>
+<tr><td>Fast</td><td class="n">54</td><td>Yes</td><td class="n">11.9 / 9.6</td><td class="n">33 / 19</td><td class="n">8.3 / 4.9</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A0 (11.5, 132.0) facing 180&#176;; A1 (57.0, 72.0) facing 0&#176;. B0 (11.5, 12.0) facing 180&#176;; B1 (14.1, 37.4) facing 47&#176;; B2 (9.0, 63.0) facing 180&#176;.</p>
+<p><strong>Test first:</strong> Is A&#x27;s loading under 1.6 s per piece? If not, stay with option 5.</p>
+</details>
+<h3>Driver control</h3>
+<p>Every score starts from the 28 points of auto option 2 and includes 42 for parking both robots. All six can earn the Endgame RP.</p>
+<div class="scroll"><table><thead><tr><th>Option</th><th class="n">If blue does nothing</th><th class="n">Hard to undo</th><th class="n">Parked A / B (s)</th><th class="n">Highest placement</th><th>Best for</th></tr></thead><tbody>
+<tr><td><a href="#driver-1">1. Home first</a></td><td class="n">112</td><td class="n">92</td><td class="n">44 / 48</td><td class="n">36 in</td><td>Slow robots, or heavy defense</td></tr>
+<tr><td><a href="#driver-2">2. Two neutral goals</a></td><td class="n">180</td><td class="n">84</td><td class="n">84 / 72</td><td class="n">38 in</td><td>Blue ignores the rollers</td></tr>
+<tr><td><a href="#driver-3">3. Center control</a></td><td class="n">186</td><td class="n">86</td><td class="n">72 / 66</td><td class="n">35 in</td><td>We are behind</td></tr>
+<tr class="pick"><td><a href="#driver-4">4. Late strike</a></td><td class="n">179</td><td class="n">113</td><td class="n">99 / 103</td><td class="n">29 in</td><td>Most matches</td></tr>
+<tr><td><a href="#driver-5">5. Score and deny</a></td><td class="n">171</td><td class="n">86</td><td class="n">72 / 71</td><td class="n">35 in</td><td>Blue is stacking on N2</td></tr>
+<tr><td><a href="#driver-6">6. One robot carries</a></td><td class="n">146</td><td class="n">83</td><td class="n">84 / 19</td><td class="n">36 in</td><td>A partner that can&#8217;t score</td></tr>
+</tbody></table></div>
+<p class="note">&#8220;If blue does nothing&#8221; and &#8220;Hard to undo&#8221; are points. Heights use 6.5 in per layer. At 4 in per layer they are 23, 26, 25, 19, 25 and 23 in, in the same order.</p>
+<details open id="driver-1"><summary>Driver 1. Home first</summary><ul><li>Fill R1 and R2 up to 6 pins each, then guard the red roller and park.</li><li>Both goals are full by about 45 s, so the rest of the time earns nothing.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 1. Robot A goes to R1, then R1, then its loader to park. Robot B goes to R2, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-2dd648b6.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
+<tr><td>B1</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">15&#8211;30</td><td class="n">52 (+12)</td></tr>
+<tr><td>A2</td><td>Place 1 red pin + 1 cup on R1</td><td class="n">30&#8211;41</td><td class="n">58 (+6)</td></tr>
+<tr><td>A</td><td>Drive to loader LA and park</td><td class="n">41&#8211;44</td><td class="n">79 (+21)</td></tr>
+<tr><td>B2</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">30&#8211;45</td><td class="n">91 (+12)</td></tr>
+<tr><td>B</td><td>Drive to loader LB and park</td><td class="n">45&#8211;48</td><td class="n">112 (+21)</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">112</td><td class="n">92</td><td>Yes</td><td class="n">55 / 61</td><td class="n">13 / 14</td><td class="n">12 / 15</td></tr>
+<tr><td>Plan</td><td class="n">112</td><td class="n">92</td><td>Yes</td><td class="n">44 / 48</td><td class="n">16 / 18</td><td class="n">12 / 15</td></tr>
+<tr><td>Fast</td><td class="n">112</td><td class="n">92</td><td>Yes</td><td class="n">38 / 41</td><td class="n">19 / 20</td><td class="n">12 / 15</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A1,2 at R1 (14.1, 106.6). B1,2 at R2 (14.1, 37.4). Highest placement: 36 in. Loader pieces used after auto: 3 yellow/red pins, 4 other pins with a yellow half, 7 cups.</p>
+<p><strong>Test first:</strong> Can our lift place the 6th pin, about 36 in up?</p>
+</details>
+<details open id="driver-2"><summary>Driver 2. Two neutral goals</summary><ul><li>A finishes the R1 stack, then works N1. B works N2, then R2. Each turns its neutral roller.</li><li>If blue turns both neutral rollers, 51 of our points go to blue. Put red pins low and yellow pins on top.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 2. Robot A goes to R1, then N1, then N1, then N1, then its loader to park. Robot B goes to N2, then N2, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-8d4ec551.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
+<tr><td>B1</td><td>Place 2 red + 1 yellow pins + 2 cups on N2, then turn that roller to red</td><td class="n">15&#8211;37</td><td class="n">63 (+23)</td></tr>
+<tr><td>A2</td><td>Place 3 red pins + 2 cups on N1, then turn that roller to red</td><td class="n">30&#8211;51</td><td class="n">86 (+23)</td></tr>
+<tr><td>B2</td><td>Place 2 yellow pins + 2 cups on N2</td><td class="n">37&#8211;53</td><td class="n">102 (+16)</td></tr>
+<tr><td>A3</td><td>Place 2 yellow pins + 2 cups on N1</td><td class="n">51&#8211;68</td><td class="n">118 (+16)</td></tr>
+<tr><td>B3</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">53&#8211;69</td><td class="n">130 (+12)</td></tr>
+<tr><td>B</td><td>Drive to loader LB and park</td><td class="n">69&#8211;72</td><td class="n">151 (+21)</td></tr>
+<tr><td>A4</td><td>Place 1 yellow pin + 1 cup on N1</td><td class="n">68&#8211;80</td><td class="n">159 (+8)</td></tr>
+<tr><td>A</td><td>Drive to loader LA and park</td><td class="n">80&#8211;84</td><td class="n">180 (+21)</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">180</td><td class="n">84</td><td>Yes</td><td class="n">112 / 95</td><td class="n">16 / 16</td><td class="n">33 / 27</td></tr>
+<tr><td>Plan</td><td class="n">180</td><td class="n">84</td><td>Yes</td><td class="n">84 / 72</td><td class="n">19 / 19</td><td class="n">33 / 27</td></tr>
+<tr><td>Fast</td><td class="n">180</td><td class="n">84</td><td>Yes</td><td class="n">70 / 60</td><td class="n">22 / 22</td><td class="n">33 / 27</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A1 at R1 (14.1, 106.6); A2,3,4 at N1 (59.5, 128.0). B1,2 at N2 (59.5, 16.0); B3 at R2 (14.1, 37.4). Highest placement: 38 in. Loader pieces used after auto: 7 yellow/red pins, 8 other pins with a yellow half, 13 cups.</p>
+<p><strong>Test first:</strong> How long does it take us to turn a roller back?</p>
+</details>
+<details open id="driver-3"><summary>Driver 3. Center control</summary><ul><li>A finishes the R1 stack, then makes two trips to the center. B fills R2, then places a stack on N2.</li><li>Blue can take pieces off the center until 90 s.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 3. Robot A goes to R1, then C, then C, then its loader to park. Robot B goes to R2, then R2, then N2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-88c45ba8.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
+<tr><td>B1</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">15&#8211;30</td><td class="n">52 (+12)</td></tr>
+<tr><td>B2</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">30&#8211;45</td><td class="n">64 (+12)</td></tr>
+<tr><td>A2</td><td>Place 3 red pins + 3 cups on C</td><td class="n">30&#8211;49</td><td class="n">107 (+43)</td></tr>
+<tr><td>B3</td><td>Place 2 red pins + 1 cup on N2, then turn that roller to red</td><td class="n">45&#8211;62</td><td class="n">122 (+15)</td></tr>
+<tr><td>B</td><td>Drive to loader LB and park</td><td class="n">62&#8211;66</td><td class="n">143 (+21)</td></tr>
+<tr><td>A3</td><td>Place 2 yellow pins + 2 cups on C</td><td class="n">49&#8211;67</td><td class="n">165 (+22)</td></tr>
+<tr><td>A</td><td>Drive to loader LA and park</td><td class="n">67&#8211;72</td><td class="n">186 (+21)</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">186</td><td class="n">86</td><td>Yes</td><td class="n">96 / 87</td><td class="n">19 / 15</td><td class="n">35 / 24</td></tr>
+<tr><td>Plan</td><td class="n">186</td><td class="n">86</td><td>Yes</td><td class="n">72 / 66</td><td class="n">23 / 18</td><td class="n">35 / 24</td></tr>
+<tr><td>Fast</td><td class="n">186</td><td class="n">86</td><td>Yes</td><td class="n">60 / 56</td><td class="n">27 / 21</td><td class="n">35 / 24</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A1 at R1 (14.1, 106.6); A2,3 at C (62.0, 84.0). B1,2 at R2 (14.1, 37.4); B3 at N2 (59.5, 16.0). Highest placement: 35 in. Loader pieces used after auto: 7 yellow/red pins, 6 other pins with a yellow half, 12 cups.</p>
+<p><strong>Test first:</strong> Can we place 3 pins on the center in one go without a wobble?</p>
+</details>
+<details open id="driver-4"><summary>Driver 4. Late strike (our pick)</summary><ul><li>Score early, then place two ready stacks just after 90 s.</li><li>Each robot gets one chance, so a dropped stack costs the whole trip.</li><li>Blue can still add pieces or turn a roller.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 4. Robot A goes to R1, then N1, then C, then its loader to park. Robot B goes to R2, then R2, then N2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-d7e9162c.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
+<tr><td>B1</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">15&#8211;30</td><td class="n">52 (+12)</td></tr>
+<tr><td>B2</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">30&#8211;45</td><td class="n">64 (+12)</td></tr>
+<tr><td>A2</td><td>Place 2 yellow pins + 1 cup on N1, then turn that roller to red</td><td class="n">30&#8211;47</td><td class="n">79 (+15)</td></tr>
+<tr><td>A3</td><td>Wait about 26 s for the 90 s call. Place 3 red pins + 3 cups on C</td><td class="n">47&#8211;94</td><td class="n">122 (+43)</td></tr>
+<tr><td>B3</td><td>Wait about 37 s for the 90 s call. Place 2 red pins + 1 cup on N2, then turn that roller to red</td><td class="n">45&#8211;99</td><td class="n">137 (+15)</td></tr>
+<tr><td>A</td><td>Drive to loader LA and park</td><td class="n">94&#8211;99</td><td class="n">158 (+21)</td></tr>
+<tr><td>B</td><td>Drive to loader LB and park</td><td class="n">99&#8211;103</td><td class="n">179 (+21)</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">179</td><td class="n">113</td><td>Yes</td><td class="n">103 / 108</td><td class="n">17 / 15</td><td class="n">30 / 24</td></tr>
+<tr><td>Plan</td><td class="n">179</td><td class="n">113</td><td>Yes</td><td class="n">99 / 103</td><td class="n">21 / 18</td><td class="n">30 / 24</td></tr>
+<tr><td>Fast</td><td class="n">179</td><td class="n">113</td><td>Yes</td><td class="n">98 / 101</td><td class="n">24 / 21</td><td class="n">30 / 24</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A1 at R1 (14.1, 106.6); A2 at N1 (59.5, 128.0); A3 at C (62.0, 84.0). B1,2 at R2 (14.1, 37.4); B3 at N2 (59.5, 16.0). Highest placement: 29 in. Loader pieces used after auto: 7 yellow/red pins, 6 other pins with a yellow half, 11 cups.</p>
+<p><strong>Test first:</strong> Who calls 90 s for us? The field may have no visible timer.</p>
+</details>
+<details open id="driver-5"><summary>Driver 5. Score and deny</summary><ul><li>A plays like option 3. B fills R2 and takes up to 4 blue pieces off N2, one at a time.</li><li>Each blue pinnacle taken off N2 costs blue up to 8 points. That is not in our score.</li><li>If N2 is empty, B should score instead. Stop removing before 90 s.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 5. Robot A goes to R1, then C, then C, then its loader to park. Robot B goes to R2, then N2 to take blue pieces off, then R2, then its loader to park. Robots return to their own loader between trips." src="img/alliance-d9c6d8e8.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">40 (+12)</td></tr>
+<tr><td>B1</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">15&#8211;30</td><td class="n">52 (+12)</td></tr>
+<tr><td>A2</td><td>Place 3 red pins + 3 cups on C</td><td class="n">30&#8211;49</td><td class="n">95 (+43)</td></tr>
+<tr><td>B2</td><td>Take 4 blue pieces off N2</td><td class="n">30&#8211;53</td><td class="n">95</td></tr>
+<tr><td>B3</td><td>Place 2 yellow pins + 2 cups on R2</td><td class="n">53&#8211;67</td><td class="n">107 (+12)</td></tr>
+<tr><td>A3</td><td>Place 2 yellow pins + 2 cups on C</td><td class="n">49&#8211;67</td><td class="n">129 (+22)</td></tr>
+<tr><td>B</td><td>Drive to loader LB and park</td><td class="n">67&#8211;71</td><td class="n">150 (+21)</td></tr>
+<tr><td>A</td><td>Drive to loader LA and park</td><td class="n">67&#8211;72</td><td class="n">171 (+21)</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">171</td><td class="n">86</td><td>Yes</td><td class="n">96 / 94</td><td class="n">19 / 17</td><td class="n">35 / 22</td></tr>
+<tr><td>Plan</td><td class="n">171</td><td class="n">86</td><td>Yes</td><td class="n">72 / 71</td><td class="n">23 / 20</td><td class="n">35 / 22</td></tr>
+<tr><td>Fast</td><td class="n">171</td><td class="n">86</td><td>Yes</td><td class="n">60 / 59</td><td class="n">27 / 24</td><td class="n">35 / 22</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A1 at R1 (14.1, 106.6); A2,3 at C (62.0, 84.0). B1,3 at R2 (14.1, 37.4); B2 at N2 (59.5, 16.0). Highest placement: 35 in. Loader pieces used after auto: 5 yellow/red pins, 6 other pins with a yellow half, 11 cups.</p>
+<p><strong>Test first:</strong> Can we lift one piece off a stack without knocking the rest down?</p>
+</details>
+<details open id="driver-6"><summary>Driver 6. One robot carries</summary><ul><li>B drives to its loader and stays parked. A builds R1, then the center, then N1, then adds one more layer to R1.</li><li>Stop after any trip and park.</li></ul>
+<div class="plan2"><figure><img width="799" height="1122" alt="Field map for driver option 6. Robot A goes to R1, then C, then N1, then R1, then its loader to park. Robot B goes to its loader to park. Robots return to their own loader between trips." src="img/alliance-30b4e28e.png"><figcaption>Solid line: robot A. Dashed line: robot B. The number is the trip.</figcaption></figure>
+<div>
+<div class="scroll steps"><table><thead><tr><th>Trip</th><th>Do this</th><th class="n">Clock (s)</th><th class="n">Points so far</th></tr></thead><tbody>
+<tr><td>B</td><td>Drive to loader LB and park</td><td class="n">15&#8211;19</td><td class="n">49 (+21)</td></tr>
+<tr><td>A1</td><td>Place 2 red pins + 2 cups on R1</td><td class="n">15&#8211;30</td><td class="n">61 (+12)</td></tr>
+<tr><td>A2</td><td>Place 3 red pins + 3 cups on C</td><td class="n">30&#8211;49</td><td class="n">104 (+43)</td></tr>
+<tr><td>A3</td><td>Place 2 red pins + 1 cup on N1, then turn that roller to red</td><td class="n">49&#8211;68</td><td class="n">119 (+15)</td></tr>
+<tr><td>A4</td><td>Place 1 yellow pin + 1 cup on R1</td><td class="n">68&#8211;81</td><td class="n">125 (+6)</td></tr>
+<tr><td>A</td><td>Drive to loader LA and park</td><td class="n">81&#8211;84</td><td class="n">146 (+21)</td></tr>
+</tbody></table></div>
+</div></div>
+<div class="scroll"><table><thead><tr><th>Speed</th><th class="n">Points</th><th class="n">Hard to undo</th><th>Endgame RP</th><th class="n">Parked A / B (s)</th><th class="n">Average driving speed A / B (in/s)</th><th class="n">Distance A / B (ft)</th></tr></thead><tbody>
+<tr><td>Careful</td><td class="n">146</td><td class="n">83</td><td>Yes</td><td class="n">111 / 20</td><td class="n">16 / 17</td><td class="n">35 / 5</td></tr>
+<tr><td>Plan</td><td class="n">146</td><td class="n">83</td><td>Yes</td><td class="n">84 / 19</td><td class="n">20 / 22</td><td class="n">35 / 5</td></tr>
+<tr><td>Fast</td><td class="n">146</td><td class="n">83</td><td>Yes</td><td class="n">70 / 18</td><td class="n">23 / 25</td><td class="n">35 / 5</td></tr>
+</tbody></table></div>
+<p class="note">Stops (x, y) in inches: A1,4 at R1 (14.1, 106.6); A2 at C (62.0, 84.0); A3 at N1 (59.5, 128.0). Highest placement: 36 in. Loader pieces used after auto: 7 yellow/red pins, 1 other pin with a yellow half, 7 cups.</p>
+<p><strong>Test first:</strong> What is our partner&#x27;s one reliable job? Ask before the match.</p>
+</details>
+  </section>
+  <section id="robot"><h2>What the robot needs</h2>
+<div class="scroll"><table><thead><tr><th>Need</th><th>Why</th><th>Number to design for</th></tr></thead><tbody>
+<tr><td>Size</td><td>Starting limit, and the limit at any time in the match (Section 2)</td><td>18 x 18 x 18 in at the start, never wider or longer than 24 x 24 in, no height limit</td></tr>
+<tr><td>Footprint while driving</td><td>It must fit between the wall cups and the red goal, a gap of about 17 in</td><td>16 in or less</td></tr>
+<tr><td>Lift</td><td>The plan&#8217;s highest placement is the last trip to R2</td><td>29 in at 6.5 in per layer, or 19 in at 4 in per layer</td></tr>
+<tr><td>Center goal reach</td><td>The goal is about 8.8 in tall and starts with a pin in it</td><td>About 15 in of lift, holding 3 pins and 3 cups</td></tr>
+<tr><td>Nest from below</td><td>Every load in the plan goes under the stack, so the robot lowers its stack onto the piece</td><td>Up to 3 pins and 3 cups in one stack</td></tr>
+<tr><td>Roller tool</td><td>The plan turns three rollers</td><td>About 1.5 s each</td></tr>
+<tr><td>Start and stop buttons</td><td>There is no field control. The code needs a start button for auto and must stop by itself before 15 s (5.2.6, 5.3.9).</td><td>Stop by 14 s</td></tr>
+<tr><td>Accurate driving</td><td>At the red goals a 16 in robot clears by only about 0.2 in in our model. Field parts can be 1 in off (7.3.2).</td><td>Slow down there, or aim from farther out</td></tr>
+</tbody></table></div>
+<p>Take pieces in this order to stay legal: a pinnacle first, then single cups and pins. Nest each piece before you take the next one.</p>
+  </section>
+  <section id="checklist"><h2>Match checklist</h2>
+<h3>Jobs</h3>
+<ul class="check"><li><label><input type="checkbox"><span>Calls out 80 s, 90 s and 110 s: <span class="line">&nbsp;</span> The field may have no timer you can see, so bring a stopwatch.</span></label></li><li><label><input type="checkbox"><span>Starts our robot, and stops it at the end of auto: <span class="line">&nbsp;</span></span></label></li><li><label><input type="checkbox"><span>Stops our robot at zero: <span class="line">&nbsp;</span> Holding the controller power button exits the program.</span></label></li><li><label><input type="checkbox"><span>Loads at LA: <span class="line">&nbsp;</span> Loads at LB: <span class="line">&nbsp;</span></span></label></li></ul>
+<h3>Before the match</h3>
+<ul class="check"><li><label><input type="checkbox"><span>Agree with our partner: who is A, who is B, and which auto each robot runs.</span></label></li><li><label><input type="checkbox"><span>Ask our partner for the one job they can always do.</span></label></li><li><label><input type="checkbox"><span>Eye protection on everyone (3.2.4).</span></label></li><li><label><input type="checkbox"><span>Battery charged and the right auto program picked.</span></label></li><li><label><input type="checkbox"><span>Robot inside 18 x 18 x 18 in, touching our loader and the preload, and no other pin or cup (5.2.2).</span></label></li><li><label><input type="checkbox"><span>Loaders down. Controllers on the floor or table.</span></label></li><li><label><input type="checkbox"><span>Pieces sorted for loading: pinnacles, single cups, single pins, with the correct half up.</span></label></li></ul>
+<h3>During the match</h3>
+<ul class="check"><li><label><input type="checkbox"><span>Auto over: nothing moves until the timer restarts.</span></label></li><li><label><input type="checkbox"><span>R1 has 5 red halfpins.</span></label></li><li><label><input type="checkbox"><span>Before loading the last stacks: look at what is on top of the center and N2.</span></label></li><li><label><input type="checkbox"><span>80 s: last chance to start removing a blue piece.</span></label></li><li><label><input type="checkbox"><span>90 s: call it out loud. Then place the last two stacks.</span></label></li><li><label><input type="checkbox"><span>110 s: both robots go and park, one at each loader.</span></label></li><li><label><input type="checkbox"><span>Before the end: at least one roller shows red. We want all three.</span></label></li><li><label><input type="checkbox"><span>Zero: everything stops. Controllers down.</span></label></li></ul>
+  </section>
+  <section id="practice"><h2>Practice tests</h2>
+<p>Our times are guesses. Run these and write in your own numbers.</p>
+<div class="scroll"><table><thead><tr><th>Test</th><th class="n">We assumed</th><th>Try 1</th><th>Try 2</th><th>Try 3</th></tr></thead><tbody>
+<tr><td>How much taller a stack gets when you add one cup and one pin</td><td class="n">6.5 in</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Take one piece at the loader and nest it</td><td class="n">2.0 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Take a pinnacle with an empty robot</td><td class="n">1.5 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Place on an empty red goal</td><td class="n">2.1 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Place at 29 in</td><td class="n">2.9 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Turn a roller one face</td><td class="n">1.5 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Turn the robot 90&#176;</td><td class="n">0.7 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Top speed</td><td class="n">50 in/s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Speed-up</td><td class="n">60 in/s&#178;</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Loader LA to R1, in place and facing the goal</td><td class="n">3.2 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Auto option 2, robot A</td><td class="n">11.3 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Auto option 2, robot B</td><td class="n">12.1 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>R1 round trip with 2 pins and 2 cups</td><td class="n">14.6 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Center goal back to the loader, parked</td><td class="n">4.9 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Take one piece off a neutral goal and drop it clear</td><td class="n">5.0 s</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+<tr><td>Auto option 2: clean runs out of 20</td><td class="n">not known</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+</tbody></table></div>
+<p>Measure the layer height first. It decides how tall the lift must be.</p>
+  </section>
+  <section id="open"><h2>Not settled</h2>
+<h3>Ask the head referee or the Q&amp;A</h3>
+<ul><li>Must the 4 halfpins for the Auto RP be visible? We planned for yes (5.5.1).</li><li>Does the yellow pin that starts on the center goal count toward the Auto RP? We did not count it.</li><li>When a robot lowers its stack onto a piece in the loader, could that ever count as holding two stacks? Show the referee our loading steps (3.3.2).</li><li>Will there be a timer we can see, or will someone call the last 30 seconds? A call is encouraged but not promised (5.3.4).</li><li>Do the older Q&amp;A answers still stand? The site showed none when we checked on 2026-12-24. The Q&amp;A numbers here come from our copy of 2026-11-09.</li></ul>
+<h3>We still have to find out</h3>
+<ul><li>The real height of one layer: 6.5 in or 4 in.</li><li>All robot times. Nothing here has been tested on a robot.</li><li>How high a stack can get before it wobbles. We stopped at 6 pins.</li><li>Exact field positions. We measured them from the manual&#8217;s pictures.</li><li>What blue will do. No defense, blocked loaders or stolen pieces are in the times.</li></ul>
+<p class="note">The next manual, v4.0, is planned for 2027-03-16. A small update may come on 2027-02-02.</p>
+  </section>
+</main>
+<footer>
+  <p>Unofficial study guide, made with AI help. Not affiliated with or endorsed by the REC Foundation or VEX Robotics. Rules are paraphrased, so the <a href="https://games.recf.org/achieve/3.0">official manual</a> and <a href="https://games.recf.org/achieve/qa">Q&amp;A</a> always win.</p>
+  <p>Students: do not copy this into an engineering notebook. Notebook work must be your own.</p>
+</footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},F=$('cf');
+var plan={oh:7,oy:4,oc:9,or:1,n1y:2,n1c:1,n1r:1,n2h:2,n2c:1,n2r:1,ch:3,cy:1,cc:3,pk:2,st:5,ar:1,rs:2};
+function v(i){var n=Math.floor(Number($(i).value));return n>0?n:0}
+function calc(){
+ var own=5*v('oh')+v('oc')+(v('or')?5*v('oy'):0),their=v('tr')?5*v('ty'):0;
+ var n1=7*v('n1h')+(v('n1r')?7*v('n1y')+v('n1c'):0),n2=7*v('n2h')+(v('n2r')?7*v('n2y')+v('n2c'):0);
+ var lead=v('ch')>v('cb'),c=10*v('ch')+(lead?10*v('cy')+v('cc'):0),park=21*v('pk');
+ var roller=v('or')||v('tr')||v('n1r')||v('n2r'),erp=v('st')>=5&&roller&&v('pk')>0;
+ $('total').textContent=own+their+n1+n2+c+park;
+ $('erp').textContent=erp?'Yes':'No';
+ $('rp').textContent=v('rs')+v('ar')+(erp?1:0);
+ $('parts').textContent='Our goals '+own+', their goals '+their+', neutral 1 '+n1+', neutral 2 '+n2+', center '+c+', parking '+park+'.';
+}
+function fill(p){Array.prototype.forEach.call(F.elements,function(e){if(e.id&&(e.tagName==='INPUT'||e.tagName==='SELECT'))e.value=p[e.id]||0});calc()}
+F.addEventListener('input',calc);F.addEventListener('change',calc);
+F.addEventListener('submit',function(e){e.preventDefault()});
+$('bp').addEventListener('click',function(){fill(plan)});$('bc').addEventListener('click',function(){fill({})});
+calc();
+var T=$('tog');T.addEventListener('click',function(){var o=T.textContent.indexOf('Close')<0;document.querySelectorAll('#options details').forEach(function(x){x.open=o});T.textContent=o?'Close all plans':'Open all plans'});
+document.querySelectorAll('#options td a').forEach(function(l){l.addEventListener('click',function(){$(l.getAttribute('href').slice(1)).open=true})});
+})();
+</script>
+<script>
+/* Open closed details for printing, then close them again */
+addEventListener("beforeprint",()=>document.querySelectorAll("details:not([open])").forEach(d=>{d.open=true;d.dataset.p=1}));
+addEventListener("afterprint",()=>document.querySelectorAll("details[data-p]").forEach(d=>{d.open=false;delete d.dataset.p}));
+</script>
+</body>
+</html>
